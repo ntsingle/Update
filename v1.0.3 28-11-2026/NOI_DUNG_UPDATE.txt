@@ -89,6 +89,10 @@ GOI CAP NHAT PHONG THAN ONLINE - BAN VA v1.0.3 (28/11/2026)
 - 29/11 23:18: Fix quest Auto labels and page bounds
 - 29/11 23:26: Fix TCVN3 quest Auto labels and center the window on open
 - 29/11 23:40: Auto nhiem vu: tuong tac NPC va giao dien den-vang
+- 30/11 14:09: Launcher 1.4.1: uu tien cap nhat Local khi bang hoac cao hon GitHub; khong ghi de checksum va tin tuc Local; doi chieu noi dung bang SHA-256.
+- 30/11 14:09: Auto Alt+I: 4 tab, phan trang, Cai tung nhiem vu, tu di va tu danh theo buoc. Hoi sinh tai cho va tu mua phu chua ho tro.
+- 30/11 14:11: Launcher 1.4.1: sua kiem tra Local + GitHub, uu tien Local bang hoac cao hon, giu checksum va tin tuc Local.
+- 30/11 14:11: Auto Alt+I: 4 tab, phan trang, Cai tung nhiem vu, tu di va tu danh theo buoc; hoi sinh tai cho va tu mua phu chua ho tro.
 
 Tong so file trong goi:
-9
+10
