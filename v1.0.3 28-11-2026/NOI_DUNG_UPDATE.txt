@@ -1,0 +1,94 @@
+﻿================================================================================
+GOI CAP NHAT PHONG THAN ONLINE - BAN VA v1.0.3 (28/11/2026)
+================================================================================
+
+1. Danh sach file trong ban cap nhat:
+   - files/Client/CoreClient.dll     : Thu vien loi Client (xu ly mau drop tren dat, tinh cong luc vu khi, kham nam)
+   - files/Client/Game.exe           : File chay game (giao dien F5 bang ky nang, hop tooltip nen den mo co vien sac net, chong lech chu)
+   - files/Client/Engine.dll         : Engine Client
+   - files/Client/data/phongthan.pak : Du lieu Client
+   - files/Server/CoreServer.dll     : Thu vien loi Server (dong bo mau vat pham drop tren dat, tinh cong luc)
+   - files/Server/Engine.dll         : Engine Server
+   - files/Server/data/nps_pos.dat   : Du lieu vi tri NPC
+   - files/Server/data/phongthan.pak : Du lieu Server
+   - files/Server/data/scripts.pak   : Script Server (da sua KTC & don tan du Vo Lam)
+
+2. Chi tiet cac loi da duoc sua trong dot nay:
+   a) Mau sac roi vat pham tren mat dat (Drop Item Name Color):
+      - Sua loi do Set (Chat Tu, Thong Thien...) roi ra dat hien mau Vang -> hien dung mau Xanh Luc (Green - index 2) khop 100% voi hanh trang.
+      - Ho tro day du cac cap mau drop chuan Phong Than: Trang (0), Lam (1), Luc (2), Vang Hoang Kim (3), Tim (4), Cam Than Binh (5).
+
+   b) Loi "Cong luc: chua xac dinh" o vu khi:
+      - Tinh dung diem cong luc cho vu khi co khoang gia tri (*min,max*), magic va cuong hoa.
+      - An dong "Cong luc: chua xac dinh" voi cac vu khi nhiem vu / vat pham khong mang chi so cong luc.
+
+   c) Giao dien bang Ky Nang F5 & Tooltip bi de:
+      - Khoi phuc hop nen den mo chuan va vien bo sac net cho Tooltip.
+      - Can giua tieu de va mo ta ngan ky nang.
+      - Tu dong dich Tooltip sang ben phai icon khi thao tac sat le trai va mo bang F5 cach mep trai thoang dang (nLeft >= 60).
+
+   d) Loi mat am thanh khi moi vao game (phai bam ra cua so khac quay lai moi co tieng):
+      - Them co DSBCAPS_GLOBALFOCUS va chuyen DirectSound sang DSSCL_NORMAL trong Engine.dll.
+
+   e) Mo day du tinh nang Thang cap Vu Khi & Trang Bi (1 - 15 sao) tai Xich Tung Tu:
+      - Mo moc thang cap 13, 14, 15 sao (thang13den15) theo bang cong thuc va phi VNG goc trong phongthan.pak.
+      - Ap dung dung luat that bai moc 13-15 sao: rot ve moc +9 sao (khong mat do, khong ve +0).
+      - Ho tro day du cac loai vu khi/trang bi (bao gom vu khi tam xa, amulet, signet).
+      - Hien thi du 1-15 ngoi sao vang goc, dong mo ta "Da thang cap ... lan" va giu hieu ung phat sang hao quang tu +12 den +15 sao.
+
+================================================================================
+- 28/11 23:16: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 09:08: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 09:47: Map Editor: vat the 1073
+- 29/11 10:28: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 11:45: Fix Can Khon Luan NPC relocation within Trieu Ca/Tay Ky.
+- 29/11 11:45: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 14:08: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 14:08: Ngu Linh Su UI 3 man hinh; bind ScriptPath NPC 1949.
+- 29/11 14:24: Fix: xu ly ma mau trong ten NPC tren thanh muc tieu
+- 29/11 14:46: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 15:16: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 15:54: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 16:11: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 16:49: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 18:02: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 18:06: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 18:09: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 18:30: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 19:02: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 19:10: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 19:18: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 19:40: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 19:41: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 19:43: Map Editor: vat the 1005
+- 29/11 19:52: Map Editor: vat the 1005
+- 29/11 20:12: Map Editor: dong goi vat the vao Server Settings, khong dua Source vao goi.
+- 29/11 20:21: Map Editor: vat the 1005
+- 29/11 20:43: Map Editor: vat the 1073
+- 29/11 20:48: Map Editor vat the duoc dong goi trong phongthan.pak; khong kem file roi Server Settings.
+- 29/11 21:25: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 21:33: Sua tab trang thai Nhan gioi/Tien Ma tu theo map va cho phep chuyen tab thu cong
+- 29/11 21:38: Giu tab trang thai da chon thu cong, chi tu chon theo map khi mo cua so
+- 29/11 21:45: Chi dat tab mac dinh khi mo cua so trang thai, giu tab thu cong khi cua so dang mo
+- 29/11 21:46: Giu tab da chon khi du lieu Tien Ma chua doc duoc va chi tu chon mac dinh khi mo cua so
+- 29/11 22:12: Auto nhiem vu rieng Alt+I
+- 29/11 22:13: Auto nhiem vu: nut dung hien trang thai dung
+- 29/11 22:17: Sua nen cua so Auto nhiem vu: bo alpha ARGB khoi RU_T_SHADOW
+- 29/11 22:21: Auto nhiem vu: dung khung giao dien VNG co san
+- 29/11 22:24: Auto nhiem vu: dung khung VNG panel chung, khong de chong noi dung so nhiem vu
+- 29/11 22:34: Tach du lieu Auto nhiem vu khoi Alt+N
+- 29/11 22:34: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 22:35: Auto nhiem vu: gioi han truy van nen khi cua so an
+- 29/11 22:58: Tach tab Auto nhiem vu theo nhom
+- 29/11 22:58: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 22:59: Auto nhiem vu: giao dien tab va bam chon dung dong
+- 29/11 22:59: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 23:01: Auto nhiem vu: phan loai va tach tab
+- 29/11 23:01: Cap nhat toa do nhiem vu trong scripts.pak.
+- 29/11 23:17: Redesign quest Auto UI with paging and safe queue options
+- 29/11 23:18: Fix quest Auto labels and page bounds
+- 29/11 23:26: Fix TCVN3 quest Auto labels and center the window on open
+- 29/11 23:40: Auto nhiem vu: tuong tac NPC va giao dien den-vang
+
+Tong so file trong goi:
+9
