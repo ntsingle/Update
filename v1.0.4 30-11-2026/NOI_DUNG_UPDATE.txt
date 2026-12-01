@@ -1,0 +1,33 @@
+﻿UPDATE v1.0.4 30-11-2026
+
+- 30/11 16:16: Auto nhiem vu: tu dong xac nhan khi nhan nhiem vu moi tai dung NPC.
+- 30/11 17:11: NPC: bam tu xa de nhan vat tu tien den; mo thoai khi vao tam an toan, co khoang dem dong bo voi server.
+- 30/11 19:33: Ghep Xich Tung Tu: dua khung sang ben trai, can giua ba bieu tuong va khoi phuc tooltip vat pham
+- 30/11 20:03: Fix Xich Tung Tu icon alignment and item tooltip; retain popup position
+- 30/11 20:06: Fix Xich Tung Tu cell alignment, native catalyst tooltip and level variant; retain popup position
+- 30/11 20:18: Confirm material loss before equipment compose
+- 30/11 20:26: Restore compose support item icons and align sprite frames
+- 30/11 20:28: Restore Xich Tung Tu support item icons and tooltips
+- 30/11 20:42: Center Xich Tung Tu catalyst icons using native slot frame rule
+- 30/11 20:58: Ghep Xich Tung Tu: can giua phan anh co mau trong o; tu dong an popup khi roi game
+- 30/11 21:31: Fix Xich Tung Tu: build lai CoreClient chua icon can giua va dong popup khi roi game
+- 30/11 21:39: Ghep Xich Tung Tu: can chinh quang hoc 3 icon vat pham trong o
+- 30/11 22:18: Xich Tung Tu: build Game.exe voi 3 icon can giua trong o vat pham
+- 30/11 23:14: Ghep trang bi +9 tro len: cap nhat CoreServer dung bo cong thuc PAK; Local only
+- 30/11 23:26: Tra do trong o Ghep ve F4 hoac Thu Kho khi thoat va dang nhap lai.
+- 30/11 23:40: Ghep trang bi +10 den +12: doc da da chon o hang ho tro theo dung cong thuc va bao thieu da.
+- 30/11 23:51: Hien phi moi luot o Xich Tung Tu theo dung cong thuc va nguyen lieu dang chon.
+- 30/11 23:59: Dong Tien trong khung Ghep chi hien so tien.
+- 01/12 00:13: Kỳ Trân Các: cập nhật danh mục, thông tin và tên vật phẩm.
+- 01/12 00:14: Kỳ Trân Các: cập nhật danh mục, thông tin và tên vật phẩm.
+- 01/12 00:19: Kỳ Trân Các: cập nhật danh mục, thông tin và tên vật phẩm.
+- 01/12 08:49: Cap nhat toa do nhiem vu trong scripts.pak.
+- 01/12 09:04: Cap nhat toa do nhiem vu trong scripts.pak.
+- 01/12 09:14: Cap nhat toa do nhiem vu trong scripts.pak.
+- 01/12 09:22: Cap nhat toa do nhiem vu trong scripts.pak.
+- 01/12 09:23: Linh Long cua Giap Si tu doi doan dao va truong dao theo ky nang dang dung.
+- 01/12 09:24: Cap nhat toa do nhiem vu trong scripts.pak.
+- 01/12 09:42: Uy thac: cho may chu xac nhan truoc khi thoat; nap script truc tiep va ghi nhat ky khi chua du mot gio.
+
+Tong so file trong goi:
+12s
