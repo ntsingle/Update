@@ -30,4 +30,4 @@
 - 01/12 09:42: Uy thac: cho may chu xac nhan truoc khi thoat; nap script truc tiep va ghi nhat ky khi chua du mot gio.
 
 Tong so file trong goi:
-12s
+13
