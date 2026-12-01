@@ -29,6 +29,7 @@
 - 01/12 09:24: Cap nhat toa do nhiem vu trong scripts.pak.
 - 01/12 09:42: Uy thac: cho may chu xac nhan truoc khi thoat; nap script truc tiep va ghi nhat ky khi chua du mot gio.
 - 01/12 11:40: Launcher: don thu muc cache ghi chu cap nhat cu.
+- 01/12 17:10: Cập nhật Launcher đón Noel.
 
 Tong so file trong goi:
 13
