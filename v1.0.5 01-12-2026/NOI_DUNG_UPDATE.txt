@@ -1,0 +1,59 @@
+﻿UPDATE v1.0.5 01-12-2026
+
+- 01/12 17:10: Đang cập nhật
+- 01/12 18:23: Tiền Đồng: giảm tỷ lệ rơi của quái thường từ 15% xuống 1%.
+- 01/12 19:32: Triệu Hồi: căn số máu vào giữa thanh máu.
+- 01/12 19:50: Ngũ Chuyển Càn Khôn: hiển thị sát thương, thời gian, năng lượng và cấp tiếp theo khi rê chuột.
+- 01/12 19:50: Tiên Ma: sửa hiển thị số kinh nghiệm lớn trong Trạng thái.
+- 01/12 20:03: Ngũ Chuyển Càn Khôn: đưa khung thông tin lên trên khi sát mép dưới.
+- 01/12 20:03: Càn Khôn Tiên và Ma tự tìm quái địch trong tầm khi mục tiêu đã chọn mất hoặc không hợp lệ.
+- 01/12 20:23: Ngũ Chuyển Càn Khôn Tiên và Ma: phát vòng lửa khi các tia xanh bay hết đường.
+- 01/12 22:57: NPC Editor: dong bo ten va cap da luu vao PAK va goi cap nhat.
+- 01/12 23:50: Tiên Ma: mở trần kỹ năng Nhân giới cấp 12 sau khi đã gia nhập Tiên hoặc Ma, dùng các mốc EXP 10→11 và 11→12 sẵn có.
+- 02/12 00:03: Ngũ Chuyển Càn Khôn: bỏ hộp xác nhận khi thiếu mục tiêu hợp lệ hoặc chưa đủ năng lượng.
+- 02/12 00:19: Ngũ Chuyển Càn Khôn Tiên và Ma: thêm sét xanh dưới người thi triển và lốc tím tại mục tiêu, cùng vòng tia xanh và lửa.
+- 02/12 00:19: Dị Nhân: mở kỹ năng gọi thú và Triệu Hồi cấp 11–12 sau khi gia nhập Tiên Ma.
+- 02/12 01:33: NPC Editor: dong bo ten va cap da luu vao PAK va goi cap nhat.
+- 02/12 01:33: NPC Editor: dong bo ten va cap da luu vao PAK va goi cap nhat.
+- 02/12 01:37: Cap nhat toa do nhiem vu trong scripts.pak.
+- 02/12 01:39: Auto nhiem vu Alt+I: hoan thien tu bao cao/tra nhiem vu mot chieu, loc uu tien dung quai nhiem vu, mo ruong Tan Thu, hoi sinh tai cho (Quy Hon Chau/Chi Nhan/1 Xu), tu mua Hoi Thanh Phu theo han Xu/luong ngay, ve thanh chon 5 thanh, ve bai train da map va dem luot day du tab Hang ngay
+- 02/12 01:59: Cap nhat toa do nhiem vu trong scripts.pak.
+- 02/12 02:00: Sua kiem tra he phai 21 NPC nhiem vu Tan Thu 3 lang; bo sung Ui\LaunchGame.ini va phat nhac nen khi khoi dong Game.exe
+- 02/12 07:31: Drop Nhân giới: thêm 52 bảng theo cấp vật phẩm trong danh sách VNG và tỷ lệ mẫu. Sửa lượt gieo Tiền Đồng 1% cho quái thường.
+- 02/12 07:37: Hoàn Cẩu: bổ sung 18 dòng trang bị Lục bộ cấp 20 theo danh sách VNG.
+- 02/12 07:46: Hoàn Cẩu: bổ sung 16 dòng trang bị trắng theo bảng Yểm Hỏa, tỷ lệ 0,01% mỗi dòng.
+- 02/12 08:02: Drop Nhân giới: đồng bộ đủ một bản trắng 0,02% và một bản Lục 0,01% cho mỗi món trong bảng của 33 mẫu quái.
+- 02/12 08:31: Cap nhat toa do nhiem vu trong scripts.pak.
+- 02/12 08:32: Hoan thien he thong Ky Nang F5 3 tab Ky / Phong / Phu: 5 ky nang Phong Than chuyen sinh (1478-1488), 6 o Phu Thach + Ngung Tu Phu Thach chuan VNG (462 Phu Thach 4 he phai)
+- 02/12 08:43: Them hop thoai Goi Y He Thong khi bam Ngung Tu Phu Thach; them do tre click NPC va chon thoai cho Auto Quest chong ket ban thoai
+- 02/12 08:56: Drop Tiên Ma: Tool chỉnh tỷ lệ theo bản đồ và mã quái, CoreServer áp dụng bảng đã lưu.
+- 02/12 09:13: Sua Auto Quest tu xac nhan hop thoai OK/Cancel (Tin ham...), mo rong khop ten & khoang cach NPC va ha Z-order cua so Auto de khong che bang thoai
+- 02/12 09:20: Kỳ Trân Các: cập nhật danh mục, thông tin và tên vật phẩm.
+- 02/12 09:49: Cap nhat toa do nhiem vu trong scripts.pak.
+- 02/12 10:03: Item Editor: cập nhật bảng dữ liệu.
+- 02/12 10:28: Auto Alt+I: mac dinh theo gioi han ngay cua game, cho chinh tay trong khung Cai
+- 02/12 10:43: Chat item: sua loi crash chia cho 0 khi bam vat pham tren kenh chat, hien dung thong tin/cuong hoa/kham nam va giao dien chuan VNG
+- 02/12 11:05: Chat item: sua sai mau vat pham (lay dung mau tieu de), sua bong chat trong (doi ngoac [...] giong ban goc), sua xuong dong lon xon bang PhongThanDrawTooltipLines
+- 02/12 11:05: Chat item: dong bo ngoac vuong [...] cho UiPlayerBar, dung mau tieu de do va bong chat
+- 02/12 11:35: Fix crash khi post vat pham co the mau <c> / ten dai len kenh chat va lay dung mau ten vat pham
+- 02/12 12:12: Represent3: sua nen den khi dang nhap va chon nhan vat, hien thi du lop sprite va dung kich thuoc cua so.
+- 02/12 12:25: Represent3: doi do phan giai va che do hien thi ngay trong game. Can lai truc nhan vat, hieu ung va diem bam tren ban do.
+- 02/12 12:33: Represent3: ho tro 800x600, 1024x768, 1600x900 va 1920x1080 o cua so va toan man hinh, chuyen che do bang Alt+Enter.
+- 02/12 12:42: Represent3: ve lai nen ban do sau khi doi do phan giai ngay trong game.
+- 02/12 12:57: Represent3: hien thi dung mau cua tung trang thai cac tab Ky, Phong va Phu.
+- 02/12 13:11: Mo du 9 ky nang Chuyen Sinh con thieu + doi sach tai Lao Lao va Hoa + sua 126 vien Phu Thach Hon Chu dung ky nang goc
+- 02/12 13:15: Launcher: thu gon o do phan giai va che do cua so, them lua chon do hoa 2D/3D trong Thiet Lap.
+- 02/12 13:34: Launcher: dung hinh Thietlap-Noel.png moi va nut chon che do 3D/2D theo hinh.
+- 02/12 15:34: Hoan thien day du 6 chuc nang NPC Chuyen Sinh Lao Lao chuan VNG (Cuu Chuyen Binh, Chuyen Sinh Binh, Nhiem Vu, Huy Nhiem Vu, Chuyen Sinh 1-6 + Giang Linh Sieu Cap, Tu Luyen buff)
+- 02/12 15:44: Bo ban sach Chuyen Sinh o NPC Lao Lao & Hoa (de huynh lam drop map Tien Ma), chuan hoa dau tieng Viet TCVN3
+- 02/12 16:07: Sua loi dau
+- 02/12 16:07: trong hoi thoai Lao Lao va hien thi dung 6 nut bo tron 2x3 chuan VNG
+- 02/12 16:51: Cap nhat uythac_vng.lua (ho tro Quy Chan Don x1.5 EXP) va bo chen Di Ngoai Phu khoi trang 2 tab HOT Ky Tran Cac
+- 02/12 17:22: Launcher: mở bộ cài tải Client, Server và SQL LocalDB cho máy mới. Giữ dữ liệu tài khoản khi đã cài.
+- 02/12 18:55: Launcher: hiển thị thông báo máy chủ Phong Thần khi tải bộ cài, hướng dẫn kiểm tra mạng khi mất kết nối.
+- 02/12 21:02: Bộ cài: sửa lỗi đọc tệp khôi phục tài khoản trên Windows PowerShell 5.1, cho phép cài tiếp từ thư mục đã tải.
+- 02/12 21:11: Bộ cài: tải ba gói từ tag Install-PhongThan, có Tool Admin kèm .NET và tạo phím tắt quản trị.
+- 02/12 21:20: Bộ cài: đóng gói Tool Admin theo đúng thư mục đang dùng, tự cài .NET Desktop Runtime x64 nếu máy thiếu.
+
+Tong so file trong goi:
+10
