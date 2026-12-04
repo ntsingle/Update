@@ -14,4 +14,4 @@
 - 04/12 17:50: Cập nhật tọa độ nhiệm vụ trong scripts.pak
 
 Tong so file trong goi:
-10
+11
