@@ -1,0 +1,17 @@
+﻿UPDATE v1.0.6 02-12-2026
+
+- 02/12 22:42: Sửa lỗi mở lá Thăm (6/1/12) tại NPC Ứng Tiêm Thương, không xóa vật phẩm và mở vô hạn.
+- 02/12 22:50: Điều chỉnh lại tỷ lệ rơi Nguyên liệu
+- 03/12 00:34: Quái Tinh Anh: thêm tỷ lệ rơi ngẫu nhiên 1 trong 8 quẻ Bát Quái (3/14-21: quái xanh 30%, quái vàng 60%)
+- 03/12 09:40: Hoàn thiện hệ thống Linh Sủng thuộc tính (12 Linh Sủng + 12 Phi Thăng 1-10): Ngự Linh Sư (Quay số, Đổi vật phẩm, Ngưng tụ), Thầy Tướng Số (Nhiệm vụ ngày, Tăng cấp 1-10, Phi thăng, Sưu tập 12 Linh Sủng), mở khóa 240 cuống Linh Sủng & đồ phổ/Hộp quà Tiên Sủng, liên kết trợ chiến lv10 vào Thái Hư Linh Khuế.
+- 03/12 18:00: Thêm phím tắt thay đổi nhanh bộ trang bị. 
+- 03/12	19:00: Thêm Hồn Phách Thần Thú (F4)
+- 04/12 10:27: Sửa lỗi mất Triệu Hồi của Dị Nhân khi đăng nhập lại. Triệu Hồi còn sống lúc thoát sẽ xuất hiện cạnh chủ, giữ lượng máu còn lại và tiếp tục theo chủ chiến đấu.
+- 04/12 11:13: Sửa hình cây Nguyên Sâm trong nhiệm vụ Trừ Hỏa tại Tam Sơn Quan. Cây hiển thị đúng hình Nguyên Sâm khi đi hái.
+- 04/12 17:02: Thêm Boss Thế Giới Linh Quang Trấn Chủ cho bản Offline. Boss xuất hiện lúc 20:30, giờ máy chủ. Gặp Cổng Linh Quang ở Ngọc Hư Cung 222/197, cấp 140 trở lên. Vào trận tốn 10 Linh Thạch hoặc 2 Chìa Khóa Huyền Vũ. Hai hộ vệ xuất hiện ở 30% máu và gây hiệu ứng trong phạm vi gần. Hạ Boss nhận thưởng và mở rương Linh Quang. Có Đèn Hồi Thành trong map 1078.
+- 04/12 17:26: Đặt Cổng Linh Quang ở Ngọc Hư Cung 222/197, cạnh Lễ Quan. Lối vào dùng mẫu cổng có sẵn, có thể bấm để chọn phí vào trận. Điểm hồi thành cũng trả về cạnh cổng.
+- 04/12 17:34: Cổng Linh Quang tại Ngọc Hư Cung (222/197) hiển thị hình cửa hầm đá có bậc đi xuống.
+- 04/12 17:50: Cập nhật tọa độ nhiệm vụ trong scripts.pak
+
+Tong so file trong goi:
+10

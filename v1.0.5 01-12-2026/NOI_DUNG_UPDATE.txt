@@ -54,6 +54,7 @@
 - 02/12 21:02: Bộ cài: sửa lỗi đọc tệp khôi phục tài khoản trên Windows PowerShell 5.1, cho phép cài tiếp từ thư mục đã tải.
 - 02/12 21:11: Bộ cài: tải ba gói từ tag Install-PhongThan, có Tool Admin kèm .NET và tạo phím tắt quản trị.
 - 02/12 21:20: Bộ cài: đóng gói Tool Admin theo đúng thư mục đang dùng, tự cài .NET Desktop Runtime x64 nếu máy thiếu.
+- 02/12 22:42: Kiem tra DAT - dong goi.
 
 Tong so file trong goi:
 10
