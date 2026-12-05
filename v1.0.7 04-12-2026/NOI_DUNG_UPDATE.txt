@@ -1,0 +1,28 @@
+﻿UPDATE v1.0.7 04-12-2026
+
+- 04/12 19:52: Cập nhật Tọa độ Khoáng trường.
+- 04/12 20:01: Sửa tên Boss Thế Giới thành Thái Hư Kiếm Linh. Cổng Tang Không ở Ngọc Hư Cung 222/197 dẫn vào Tang Không Linh Trận. Tên Kiếm Linh Âm, Kiếm Linh Dương và Rương Thái Hư Kiếm Linh hiển thị trong sự kiện.
+- 04/12 20:22: Sửa lỗi nhận nhiệm vụ Kế Tục tại Thủ khố khi hành trang đầy hoặc chưa trao được Tiểu Hồng đơn. Nhân vật cấp 1–5 sẽ nhận thuốc khi phục mệnh nếu chưa nhận lúc bắt đầu. Tiến độ được giữ để có thể quay lại nhận thưởng sau khi chừa ô trống.
+- 04/12 20:40: Sửa hình Đồng Khoáng sơ cấp, trung cấp và cao cấp (mẫu 1400–1402) ở Khoáng trường. Hình quặng nằm đúng trong lòng nham thạch theo vị trí NPC trên bản đồ.
+- 04/12 20:47: Sửa lỗi cổng Tang Không không vào được sau khi Server khởi động lại. Trận Thái Hư Kiếm Linh có thể mở lại trong khung 20:30–21:15 nếu Boss chưa bị hạ. Khi Boss đã bị hạ, kết quả được lưu để tránh mở lại lượt trong ngày.
+- 04/12 20:59: Sửa lỗi cổng Tang Không từ chối khi đã có đủ 10 Linh Thạch hoặc 2 Chìa Khóa Huyền Vũ. Sửa bảng giao dịch của phần thưởng hạ Thái Hư Kiếm Linh và rương sau trận.
+- 05/12 07:10: Sửa hình Thái Hư Kiếm Linh, Kiếm Linh Âm và Kiếm Linh Dương trong Tang Không Linh Trận.
+- 05/12 08:41: Hiển thị thanh máu dài và phần trăm sinh lực trên đầu Thái Hư Kiếm Linh, Kiếm Linh Âm và Kiếm Linh Dương.
+- 05/12 08:57: Thêm hai quái Đằng Huyết xuất hiện cùng Thái Hư Kiếm Linh trong Tang Không Linh Trận.
+- 05/12 09:09: Hiển thị Danh hiệu trên đầu nhân vật. Danh hiệu đã chọn trong F3 được khôi phục sau khi đăng nhập lại.
+- 05/12 12:21: Sửa F3 Danh hiệu: giữ dòng đang chọn sau khi ẩn và cho phép bấm Hiển thị lại. Khôi phục thao tác bấm chọn từ danh sách.
+- 05/12 13:12: Thêm nhiệm vụ Chân Khí Đơn (Trung) tại Giao Giao Tiên Tử và cấp danh hiệu Tu Chân theo mốc nâng Ấn. Xem tiến độ Tu Chân để nhận lại danh hiệu từ các mốc đã đạt. Sửa nhận Hộ Mạch Đơn sau khi đủ thời gian online.
+- 05/12 14:11: Căn sáu nút bên phải bản đồ nhỏ ngang hàng với sáu nút bên trái.
+- 05/12 14:23: Gỡ tab Tài khoản CSDL khỏi Phong Thần Admin. Tool mở thẳng vào tab Nhân vật.
+- 05/12 14:38: Thêm mục Xóa đồ bị lỗi trong Túi Tân Thủ. Chọn trang bị trong F4 theo túi, hàng và cột rồi xác nhận xóa từng món.
+- 05/12 17:25: Sửa Xóa đồ bị lỗi trong Túi Tân Thủ để liệt kê toàn bộ các túi F4, gồm vật phẩm mất hình và nguyên liệu. Hộp xác nhận ghi rõ vị trí, số lượng. Đồ được bảo vệ có nhãn riêng.
+- 05/12 18:03: Thêm Tịnh hóa Linh Thú tại Thầy Tướng Số ở Tây Kỳ. Linh Thú đủ 300 Linh Lực có thể chọn một trong bốn dạng. Bổ sung tinh chế thức ăn, đổi tư chất và cho ăn thức ăn tinh chế tại NPC.
+- 05/12 18:14: Đồng bộ chức năng Thầy Tướng Số tại Triều Ca và Tây Kỳ. Cả hai có Tịnh hóa Linh Thú, Linh Sủng Thuộc Tính, Linh thú chi nguyện, Tứ Tượng và Gọi Thú Biến Thân dành cho Dị Nhân.
+- 05/12 18:14: Fix lỗi bộ cài thiếu thư mục RuntimeData/events nên không sử dung Tool được.
+- 05/12 22:27: Sửa nhiệm vụ Thám Quân đang làm bị thiếu mục lấy tin ở Đại Phu tại Mạnh Tân và các tuyến dùng chung. Có thể phục mệnh Hoàng Thiên Hóa sau khi nhận tin.
+- 05/12 22:32: Rà 46 Đại Phu của Thám Quân. Hiện mục Thám Quân - Lấy tin tại đúng NPC, giữ menu cửa hàng và sửa tọa độ chỉ đường tại Ngoài Sùng Thành, Chân núi Côn Lôn, Thủ Dương Sơn, Cự Lộc và Bích Du Cung tầng 3.
+- 05/12 22:53: Khôi phục nhật ký nhiệm vụ đang làm khi đăng nhập lại cho Thám Quân, Đạo Cụ, Thiên Công và Thiên Thụ. Thám Quân đã lấy tin hiện lại chỉ dẫn về phục mệnh Hoàng Thiên Hóa. Sửa sáu Đại Phu có thể tự ghi đã lấy tin khi mới mở đối thoại.
+- 05/12 23:03: Server tự tạo RuntimeData\events\nhat_ky khi khởi động để Tool Admin đọc được trạng thái trên máy thiếu thư mục.
+
+Tong so file trong goi:
+11
