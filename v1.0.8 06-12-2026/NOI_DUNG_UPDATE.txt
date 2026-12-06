@@ -1,0 +1,40 @@
+﻿UPDATE v1.0.8 06-12-2026
+
+- 06/12 00:04: Sửa lỗi nhận diện mã vật phẩm khi bấm chuột phải và lỗi trừ đồ của các script vật phẩm dùng cú pháp cũ. Đã kiểm tra mở hai gói Thiên Linh Thạch x20 và x30.
+- 06/12 00:04: Cho phép dùng năm cấp Dụ Lực để cộng điểm vào Sách Phong Thần. Bản Offline đặt các mức Đơn Sơ, Trung, Tinh Hoa, Cao Cấp và Thượng Phẩm lần lượt là 5, 10, 25, 50 và 100 điểm. Hệ thống trừ một món ở đúng chồng đã chọn. Điểm được lưu khi đăng nhập lại.
+- 06/12 00:15: Sửa ô hành trang F4 để biểu tượng cập nhật ngay khi số lượng trong chồng thay đổi và biến mất khi dùng hết, kể cả khi giữ cửa sổ hành trang mở.
+- 06/12 01:04: Bỏ tự tìm đường và dịch chuyển từ khung nhiệm vụ, bảng hướng dẫn và Lệnh Bài. Bấm nhiệm vụ đang làm để mở đúng mục trong sổ F11. Mục chi tiết ghi bước hiện tại, việc cần làm, tiến độ, tên nơi đến và tọa độ bằng chữ.
+- 06/12 01:04: Bỏ Auto Nhiệm Vụ Alt+I và phần tự chọn đối thoại của Auto. Giữ nhật ký sau khi đăng nhập lại và chức năng tìm đường theo tọa độ trên bản đồ.
+- 06/12 01:12: Khung nhiệm vụ Alt+N chỉ hiển thị tiến độ và cho thao tác chuột đi qua, tránh bật nhầm sổ nhiệm vụ khi đang đánh. Mở sổ bằng phím F11.
+- 06/12 01:21: Bỏ chọn Linh Sủng và Triệu Hồi bằng chuột, khóa mục tiêu và Auto đánh. Có thể chọn quái, người chơi hoặc NPC đứng chồng lên chúng như bình thường.
+- 06/12 01:40: Sửa chữ Thuộc tính và Phẩm chất thuộc tính trong tooltip vật phẩm. Tăng độ sáng của dòng chữ xanh. Sửa chữ vạn và lượng ở hành trang và giá niêm yết.
+- 06/12 07:09: Hộp thoại xác nhận của NPC hiển thị hai nút vàng Xác định và Hủy ở chân khung. Hai nút giữ đúng thao tác của từng lựa chọn.
+- 06/12 07:36: EXP dư từ đánh quái và nhận thưởng được chuyển sang cấp kế tiếp. Một lần nhận đủ EXP có thể lên nhiều cấp và giữ lại phần còn dư.
+- 06/12 07:54: Sinh Hoạt Sư có hai mục Thu thập và Khai khoáng, học từ cấp nhân vật 20. Bảng nghề hiện cấp 0/10 trước khi học và cập nhật độ thuần thục khi hái thuốc hoặc đào được khoáng. Giữ tiến độ nghề đã có và các dịch vụ sinh hoạt khác.
+- 06/12 10:38: Sửa Đục lỗ tại Lôi Chấn Tử: chọn đúng công thức theo cấp trang bị ở các dải bị chồng, báo rõ khi đặt sai ô hoặc vật phẩm bị hạn chế.
+- 06/12 10:38: Sửa thăng cấp Tam Sinh Thạch tại Xích Tùng Tử: hỗ trợ cả mẫu cũ lẫn mẫu mới đến +12, chỉ trừ số nguyên liệu công thức yêu cầu.
+- 06/12 11:51: Hiện Bàn Cổ Khai Thiên trong danh sách kỹ năng chuột phải sau khi học Khai khoáng. Trang bị Cuốc chim rồi nhấp phải vào Đồng Khoáng ở Khoáng trường để đào.
+Sửa cách ghi cấp nguyên liệu để cá và thảo dược thu được vào hành trang.
+- 06/12 13:53: Câu cá trực tiếp bằng cách nhấp trái vào Đàn Cá đã đặt ở Triều Ca từ trên bờ. Gỡ toàn bộ NPC đá Điểm Câu Cá của hệ thống cũ và cập nhật hướng dẫn tại Sinh Hoạt Sư và bảng Kỹ Năng Sống.
+- 06/12 14:12: Tăng tầm tương tác với Đàn Cá ở Triều Ca lên 500 theo mặt phẳng bản đồ để câu từ bờ. Khi bấm quá tầm, game báo cần đến gần hơn.
+- 06/12 14:33: Tăng tầm mở hội thoại và tương tác với NPC lên 500 theo mặt phẳng bản đồ. Khi bấm trong tầm, nhân vật có thể đứng tại chỗ để mở hội thoại.
+- 06/12 14:47: Sửa thao tác bấm Đàn Cá ở Triều Ca, nhận cả vùng cá quẫy và nước bắn quanh đàn. Tăng tầm câu từ bờ lên 850 theo mặt phẳng bản đồ để câu được ở khu vực 228/187.
+- 06/12 14:58: Màn hình đăng nhập: thêm Bàn phím ảo 4 hàng chuẩn bản gốc, nút mũi tên Danh sách tài khoản và ô tích Điều khoản sử dụng (nhấp vào mở cửa sổ Điều khoản & Miễn trừ trách nhiệm).
+- 06/12 15:07: Sửa lỗi nhiễu màu nền bàn phím ảo và khung Điều khoản sử dụng, hiển thị đầy đủ nội dung tiếng Việt có dấu và hạ vị trí bàn phím ảo gọn bên dưới khung đăng nhập.
+- 06/12 15:54: Căn thẳng hàng ô tích Điều khoản sử dụng với ô Nhớ tài khoản, khắc phục lệch dấu tích khi bấm và nằm gọn trên vạch đáy.
+- 06/12 16:55: Cập nhật đủ 7 biểu tượng thông báo tròn vàng chuẩn bản gốc (Giao dịch, Tổ đội, Hảo hữu, Quốc gia/Lãnh địa, Nhiệm vụ, Lên cấp) và mở rộng khung chữ thông báo lên 360px không bị cắt chữ.
+- 06/12 17:02: Lưu tối đa 10 tài khoản đăng nhập gần nhất vào UserData\recent_accounts.ini để chọn nhanh từ nút mũi tên Danh sách tài khoản.
+- 06/12 18:02: Đóng luôn cửa sổ Một Phím Thay Đổi và Hồn Phách Thần Thú khi bấm ESC hoặc đóng hành trang F4
+- 06/12 18:19: Bỏ phím tắt bật/tắt giao dịch (T/O) kiểu Võ Lâm; mặc định luôn bật giao dịch chuẩn Phong Thần bản gốc
+- 06/12 18:36: Nối thao tác chuột trái của giao diện với lệnh câu cá ở Triều Ca. Khi bấm trúng Đàn Cá từ bờ, game gửi lệnh câu ngay và giữ nhân vật tại chỗ trong lúc giữ chuột.
+- 06/12 18:54: Khi rê chuột lên Đàn Cá ở Triều Ca, hiện con trỏ cá vàng động và tên Đàn Cá. Rê ra ngoài thì trở về con trỏ thường.
+- 06/12 19:08: Câu cá ở Triều Ca yêu cầu trang bị Cần câu vào ô vũ khí và có hiệu lực Mồi câu hoặc Râu Rồng. Mồi dùng bằng chuột phải, hiệu lực tính theo thời gian. Cần câu và Mồi câu bán tại Tạp Hóa Triều Ca.
+- 06/12 19:42: Kỹ năng sống: Sinh Hoạt Sư yêu cầu cấp nhân vật 20 và 2.000 lượng khi học mới Luyện đơn hoặc Hỏa trù. Giữ tiến độ của người đã học. Gia công và chế tác kiểm tra cấp nghề, nguyên liệu trong hành trang và ô trống. Gia công chỉ cộng thuần thục sau khi nhận thành phẩm, hoàn nguyên liệu nếu thao tác thất bại. Bổ sung hướng dẫn cấp mỏ và phối phương Mảnh Hoàng thủy tinh.
+- 06/12 20:27: Triều Ca: Con trỏ cá vàng và tên Đàn Cá hiện khi rê chuột lên toàn bộ hoạt ảnh, kể cả phần cá nhảy và nước bắn. Có thể bấm câu ngay tại các vị trí đó.
+- 06/12 20:37: Ghi nhớ nhân vật đã chọn gần nhất theo từng tài khoản khi thoát ra vào lại màn hình chọn nhân vật
+- 06/12 21:23: Xích Tùng Tử: bảng Ghép hiển thị tên và số lượng nguyên liệu cần cho từng bậc thăng cấp Tam Sinh Thạch khi chưa đủ điều kiện.
+- 06/12 21:23: Lôi Chấn Tử: cho đục lỗ trên trang bị cấm giao dịch và giữ nguyên cờ cấm giao dịch sau khi đục. Trang bị bị khóa thao tác và nguyên liệu bị khóa vẫn được bảo vệ.
+- 06/12 21:26: Sửa lỗi mất icon và hiệu quả buff Tiểu Thiên Hương Tục Mệnh Lộ (và các buff vật phẩm trùng mã kỹ năng) sau khi đăng nhập lại hoặc dùng cộng dồn thời gian.
+
+Tong so file trong goi:
+6
