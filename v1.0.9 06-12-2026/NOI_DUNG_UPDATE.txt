@@ -1,0 +1,28 @@
+﻿UPDATE v1.0.9 06-12-2026
+
+- 06/12 23:36: Hoàn thiện tính năng so sánh trang bị trong hành trang với trang bị đang mang trên người (Ctrl+D bật/tắt ngay tại chỗ): hiện đủ hình vật phẩm, tiêu đề (Đã trang bị), viền khung và dòng hướng dẫn Nhấn Ctrl+D có thể mở/đóng so sánh trang bị.
+- 06/12 23:42: Sửa lỗi định dạng khung so sánh trang bị: giữ nguyên độ rộng chuẩn không bị ép hẹp tràn chữ, gắn (Đã trang bị) đúng dòng tên vật phẩm và bỏ vẽ trùng 2 hình trên trang bị có lỗ khảm.
+- 06/12 23:57: Chuẩn hóa khung thông tin trang bị theo bản gốc VNG: đặt dòng Nhấn Ctrl+D phía trên dòng Ctrl+Chuột trái, căn trái gọn lề mô tả và tăng độ đậm nền khung tooltip rõ chữ hơn.
+- 07/12 01:27: Thêm bảng trọng thương với ba lựa chọn Về thành, Thế mạng và Phục sinh. Bảng ghi rõ kinh nghiệm bị trừ và chi phí.
+- 07/12 01:27: Thế mạng trả lại kinh nghiệm bị trừ khi dùng một Chuộc Hồn Châu, miễn phí khi không bị mất kinh nghiệm. Phục sinh tại chỗ dùng một Tiền Đồng.
+- 07/12 01:43: Hoàn thiện khung thông tin trang bị chuẩn VNG: nền đều màu xuyên suốt không chia 2 mảng, canh giữa từ Trọng lượng trở lên, canh trái 2 dòng hướng dẫn và thêm đường viền vàng chạy mượt quanh khung trang bị.
+- 07/12 01:45: Tên nhân vật chuyển từ trắng sang xanh ngay khi đạt cấp 20, kể cả khi chưa làm nhiệm vụ Tân Thủ. Nhân vật đã có sẽ được áp dụng đúng theo cấp khi đăng nhập.
+- 07/12 01:48: Sửa lỗi bảng Về thành, Thế mạng và Phục sinh không hiện khi chính nhân vật của người chơi bị trọng thương.
+- 07/12 01:55: Canh giữa toàn bộ nội dung trong khung thông tin trang bị (gồm cả dòng hướng dẫn) và chuyển đường viền vàng chạy mượt vào đúng viền hình ảnh trang bị giống bản gốc VNG.
+- 07/12 02:03: Sửa dứt điểm lỗi cắt giữa chữ khi xuống dòng mô tả vật phẩm (KItem.cpp), canh giữa các dòng Lỗ khảm trang bị và chỉ chạy viền sáng trên hình trang bị chính để không bị dính viền.
+- 07/12 02:03: Sửa lỗi bấm Phục sinh sau khi hoạt ảnh trọng thương đã kết thúc. Phục sinh tại chỗ vẫn dùng đúng 1 Tiền Đồng.
+- 07/12 02:12: Đổi viền sáng chạy quanh hình trang bị sang dải sáng xanh lục chuyển sắc mượt đúng màu và tốc độ bản gốc VNG.
+- 07/12 02:17: Chỉnh bảng trọng thương: tách rõ ba lựa chọn, tô màu kinh nghiệm bị mất và chi phí, ghi rõ khi Thế mạng miễn phí hoặc thiếu vật phẩm.
+- 07/12 02:21: Chuẩn hóa hình xem trước trang bị theo bản gốc VNG: chạy 2 dải sáng xanh lục đối diện nhau trên cả hình lớn và hình nhỏ, ẩn hình nhỏ trùng lặp ở vũ khí và trang bị không phân biệt Nam/Nữ.
+- 07/12 02:23: Chỉnh câu chữ thông báo trọng thương thành lời hướng dẫn. Tên lựa chọn màu xanh lá, kinh nghiệm bị trừ màu đỏ và phí hồi sinh màu vàng.
+- 07/12 02:32: Giảm 50% tốc độ chạy viền sáng xanh lục quanh hình trang bị cho dịu mắt và sát nhịp bản gốc hơn.
+- 07/12 09:10: Kỹ Năng Sống: Sinh Hoạt Sư ở ba doanh trại dạy Thu thập thảo dược và Khai khoáng từ cấp 20. Tây Kỳ (187/192) hướng dẫn Luyện đơn và Gia công thuốc. Triều Ca (217/194) hướng dẫn Câu cá, Nấu ăn và Gia công thực phẩm. Các nghề ở hai thành mở từ cấp 30.
+- 07/12 09:10: Câu cá hiển thị trong bảng Kỹ Năng Sống sau khi học. Nhân vật đã luyện Câu cá hoặc hoàn thành nhập môn giữ tiến độ. Khi thả câu cần trang bị Cần câu và có hiệu lực Mồi câu hoặc Rau Rồng.
+- 07/12 12:04: Câu cá tại Triều Ca: khi câu thành công, nhân vật tạm đổi sang hình ngồi câu, quay về phía Đàn Cá và kéo cần. Ngoại hình trở lại sau khi động tác kết thúc hoặc khi nhân vật di chuyển hay giao chiến.
+- 07/12 14:43: Sửa lỗi mất toàn bộ dữ liệu Thái Hư Linh Khế (Hồ Nguyên Khí, tiến độ Chú Nguyên, Tiên Sủng đồn trú) khi thoát ra vào lại do trùng dải lưu IBBuff 4900..4995; chuyển sang dải riêng 4864..4877.
+- 07/12 18:05: Đổi nội dung và màu chữ hộp thoại trọng thương/hồi sinh giống bản gốc VNG (Bạn đã bị trọng thương, Về thành, Thế mạng, Phục sinh).
+- 07/12 18:47: Sửa lỗi mất hình nhân vật khi thuê Lạc Đà (hoặc biến hình NPC đơn) mà đang mang áo giáp: chặn SetArmor/SetHelm/SetPhiPhong/SetWeapon/SetHorse ghi đè sprite NPC_RES_NORMAL trong KNpcRes và KNpc::Activate/Init.
+- 07/12 18:54: Kiem tra DAT - dong goi.
+
+Tong so file trong goi:
+6
