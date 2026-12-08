@@ -1,0 +1,49 @@
+﻿UPDATE v1.1.0 07-12-2026
+
+- 07/12 19:56: Sửa Khai khoáng tại Khoáng trường. Sau khi học nghề và trang bị Cuốc chim, nhấp trái vào Đồng Khoáng hoặc dùng Bàn Cổ Khai Thiên để đào. Mỏ sơ cấp, trung cấp và cao cấp yêu cầu cấp nghề lần lượt là 1, 3 và 6.
+- 07/12 19:56: Lượt đào hợp lệ nhận Đồng thau nếu bảng rơi cho kết quả trống. Vật phẩm được đưa vào hành trang và độ thuần thục tăng khi nhận khoáng vật. Game báo khi đứng quá xa, thiếu dụng cụ hoặc hành trang đầy.
+- 07/12 20:29: Màn hình đăng nhập chuẩn VNG: thêm cụm 4 nút góc phải (Đăng ký tài khoản, Đổi mật khẩu, Cài đặt game, Quay lại), tích hợp bảng Đăng ký tài khoản và Đổi mật khẩu trực tiếp vào CSDL LocalDB ngay trong game.
+- 07/12 20:30: Cập nhật nhãn phiên bản v1.1.0 trên màn hình Thông báo.
+- 07/12 20:40: Dùng 4 nút .spr gốc VNG (Đăng ký tài khoản, Đổi mật khẩu, Cài đặt game, Quay lại), đặt đúng vị trí trong khung 800x600 và chỉ hiện bàn phím ảo khi nhập mật khẩu.
+- 07/12 20:51: Sửa lỗi ODBC khi đăng ký tài khoản và đổi mật khẩu (thêm SET NOCOUNT ON và duyệt SQLMoreResults); đồng bộ font chữ ô nhập và giao diện bảng Đăng ký / Đổi mật khẩu sang kính mờ viền vàng + nút .spr gốc VNG.
+- 07/12 21:08: Sửa lỗi lệch ảnh nền và bố cục màn hình đăng nhập khi đổi độ phân giải từ Cài đặt game: tự làm mới KUiLoginBackGround, KUiLogin, cụm 4 nút và bàn phím ảo theo độ phân giải mới.
+- 07/12 21:13: Sửa khung đăng nhập bị ẩn sau khi đổi độ phân giải, neo đẹp cụm 4 nút & bàn phím ảo ở mọi độ phân giải rộng, và tự căn giữa lại màn hình Chọn Server (KUiSelServer) khi quay lại.
+- 07/12 21:23: Đồng nhất tỷ lệ vị trí bàn phím ảo và cụm 4 nút màn hình đăng nhập trên cả 4 độ phân giải (800x600, 1024x768, 1600x900, 1920x1080): luôn thẳng đáy, nằm gọn phía trên dải đen 10px.
+- 07/12 21:29: Neo bàn phím ảo và cụm 4 nút đăng nhập cố định trong cùng khung 800x600 ở giữa màn hình (nOffsetX+24/656, thẳng đáy ở nOffsetY+524) để thao tác chuột gần và gọn trên mọi độ phân giải.
+- 07/12 22:01: Xích Tùng Tử hiện tên công thức, cấp nâng tiếp theo và số lượng từng nguyên liệu ngay khi đặt trang bị hoặc nguyên liệu ghép vào khung.
+- 07/12 22:01: Lôi Chấn Tử hiện vật liệu theo lỗ đục tiếp theo, lỗ trang trí hoặc viên đã chọn để khảm. Cuộn trong ô mô tả để đọc công thức dài.
+- 07/12 22:27: Khôi phục nhật ký Linh Nguyện khi đăng nhập lại. Hiện số Linh Nguyên đã thu thập, bước nhận trứng, chờ trứng nở hoặc hồi thể lực theo tiến độ đã lưu.
+- 07/12 22:42: Hoàn thiện hệ thống Thần Thú chuẩn VNG: sửa lỗi mất dữ liệu khi thoát game (dời TaskID 4878..4890) và lỗi đồng bộ HV
+- 07/12 22:42: Đã cài đủ 18 Tổ Hợp Hồn Phách, đổi Nuôi Dưỡng sang dùng Tướng Quân Lệnh, thêm vật phẩm Tinh Hồn Thú Cưỡi (3/6285), thêm NPC Thần Thú Sư tại Ngọc Hư Cung (216:198) với đủ 6 chức năng chuẩn VNG và cập nhật chuột phải Mảnh Hồn Phách / Hồn Phách.
+- 07/12 22:46: Rê chuột lên vật phẩm trong F4 để xem trạng thái khóa bảo hiểm, ràng buộc nhân vật, khóa vĩnh viễn hoặc thời điểm mở khóa. Tooltip ghi riêng các hạn chế giao dịch, bán và vứt.
+- 07/12 23:25: Sửa nút Cấm bỏ (F4) và chuẩn hóa khóa/vứt đồ (sửa lệch cột IBItem, cho vứt đồ trắng/không khóa, đồng bộ DB)
+- 07/12 23:34: Hiển thị dòng Giao dịch, Bán tiệm, Vứt bỏ (xanh = được, đỏ = không) trong tooltip vật phẩm
+- 07/12 23:41: Bảo vệ đồ lục/bộ/hoàng kim/cam/cường hóa không cho vứt bỏ (Vứt bỏ đỏ), chỉ đồ trắng được vứt bỏ.
+- 08/12 08:44: Mở giới hạn đục lỗ, trang trí và khảm ngọc lên 3 lỗ cho Nón, Đai, Giày
+- 08/12 09:38: Sửa lỗi Chỉnh lý hành trang báo bận và cho phép Chỉnh lý trong mọi trạng thái (kể cả vật phẩm xếp chồng vượt mức như Tiền Đồng)
+- 08/12 09:51: Đồng bộ thuộc tính Hồn Phách Thần Thú (tốc độ di chuyển, tốc độ đánh, tổ hợp) xuống Client để hết khựng khi di chuyển
+- 08/12 10:07: Nạp sẵn toàn bộ sprite động tác thú cưỡi/Hoán Hồn vào cache khi lên ngựa hoặc đổi Hồn Phách để không khựng khi chạy và đánh lần đầu
+- 08/12 10:25: Tự động dịch điểm đầu và điểm đích tìm đường trên bản đồ nhỏ về ô đi được gần nhất để không bị từ chối ở các map mê cung như Hải Câu
+- 08/12 10:41: Sửa hiển thị công thức Trang trí lỗ ở Lôi Chấn Tử không còn báo Chưa có công thức phù hợp
+- 08/12 10:48: Bỏ hiển thị mã ID vật phẩm trong khung gợi ý nguyên liệu Lôi Chấn Tử cho gọn đẹp, chuyên nghiệp
+- 08/12 10:57: Hiển thị và cho phép chọn 3 vật phẩm hỗ trợ chuẩn VNG (Huyền Sắc Thủy Ngân, Tinh chế Huyền Sắc Thủy Ngân, Bát Quái Bí Ngân) ở khung Đục lỗ và Trang trí lỗ Lôi Chấn Tử
+- 08/12 11:08: Chuyển nạp sẵn sprite thú cưỡi sang hàng đợi giãn từng khung hình để vào game tức thì không bị trễ ở màn hình đăng nhập
+- 08/12 11:37: Ghi đo thời gian từng bước đăng nhập vào game để tìm chính xác nguyên nhân trễ
+- 08/12 11:49: Sửa tự động kiểm tra và trừ vật phẩm hỗ trợ trong hành trang (đúng tham số CountCommonItem/RemoveCommonItem), cho phép chọn kết hợp 2 ô hỗ trợ cùng lúc ở Lôi Chấn Tử và gỡ log đo đăng nhập
+- 08/12 12:23: Điều chỉnh tỷ lệ Cường hóa dùng chung (0-3: 100%, 3-6: 70%, 6-9: 40%, 9-12: 10%, +12 trở lên: 5%) và tỷ lệ Đục lỗ (Lỗ 1: 90%, Lỗ 2: 60%, Lỗ 3: 30%, Lỗ 4: 5%)
+- 08/12 12:43: Sửa triệt để lỗi trễ 3 giây khi vào game lúc dùng Hồn Phách do KNpcResNode::GetFileName gọi đồng bộ GetImageParam ngay trong SetHorse
+- 08/12 13:10: Hỗ trợ đầy đủ Hồn Phách Thần Thú hệ Vũ Sĩ (6/1/2151-2161 + 6 tổ hợp), sửa hiển thị cánh Vũ Linh hệ Dị Nhân (yrm07/yrw07->yrx07) và gỡ prewarm gây lag khi chọn Phần Linh hệ Đạo Sĩ
+- 08/12 13:13: Cập nhật scripts.pak mở kích hoạt 11 Hồn Phách Thần Thú hệ Vũ Sĩ (6/1/2151-2161)
+- 08/12 13:27: Tự động đọc số khung hình, hướng và tốc độ trực tiếp từ header file SPR cho các Thần Thú dòng 7 (Phần Linh, Vũ Linh, Phệ Linh, Toàn Linh) bị trống bảng thông tin để hết đơ hình và hết lệch hướng
+- 08/12 13:45: Sửa tốc độ lặp khung hình của thú cưỡi và cánh Thần Thú (dùng nhịp chuẩn thay vì truyền mili-giây vào bộ đếm tick) để cánh Vũ Linh và Phần Linh vỗ mượt
+- 08/12 14:07: Tối ưu 28 file sprite Thần Thú tầng 7 (Phệ Linh, Phần Linh, Vũ Linh) từ TrueColor 24-bit sang 8-bit chuẩn (178 MB -> 66 MB), hết delay đăng nhập và hết khựng khi di chuyển/tấn công
+- 08/12 14:16: Sửa lỗi cánh Thần Thú Dị Nhân (Vũ Linh) bị đứng hình do GetTotalFrames trả về 1 frame khi fallback yrm07/yrw07 sang yrx07
+- 08/12 14:54: Sửa dứt điểm lỗi cánh Dị Nhân Vũ Linh đứng hình do GetSprInfoFromAsset trả về mặc định 16 frame / 16 hướng (1 frame/hướng), nay đọc trực tiếp số frame và hướng thật từ header file .spr
+- 08/12 16:56: Cap nhat toa do nhiem vu trong scripts.pak.
+- 08/12 16:57: Nâng cấp Tool Admin: cập nhật danh sách nhân vật Online mỗi 5 giây (thêm nút Làm mới, hết giật), phần Trang Bị hỗ trợ lọc Theo Bộ toàn game + Phát cả bộ + bổ sung Pháp Bảo, Ngọc Bội, Thần Ấn, Pháp Khí
+- 08/12 17:47: Lôi Chấn Tử: chặn bỏ 3 loại đá hỗ trợ (Huyền Sắc Thủy Ngân, Tinh chế, Bát Quái Bí Ngân) vào vòng Bát Quái, chỉ dùng qua 3 ô tick trừ thẳng trong hành trang
+- 08/12 18:00: Chặn trang bị cùng lúc 2 Pháp Bảo giống nhau ở 2 ô Pháp Bảo và đặt mặc định So sánh trang bị (Ctrl+D) là tắt
+- 08/12 18:11: Kiem tra DAT - dong goi.
+
+Tong so file trong goi:
+11
