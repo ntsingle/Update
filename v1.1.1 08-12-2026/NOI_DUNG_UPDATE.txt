@@ -1,0 +1,36 @@
+﻿UPDATE v1.1.1 08-12-2026
+
+- 08/12 19:08: Cải tiến Mài Ngọc và Quái Phù: cập nhật ngay ô gợi ý khi đặt vật phẩm vào ô 1, nhấn Enter để mài ngay (không cần xác nhận 2 lần), và mài xong tự động trả Ngọc/Quái Phù về hành trang
+- 08/12 19:54: Sửa NPC đối thoại quay về phía người chơi và giữ nguyên hướng quay đúng chuẩn VNG (không bị giật về hướng 6 giờ sau 1 giây)
+- 08/12 20:05: Cap nhat toa do nhiem vu trong scripts.pak.
+- 08/12 20:06: Sửa nhiệm vụ Mở rương (Xi Vưu, Sùng Thành, Ngọc Hư) xóa ngay khỏi bảng theo dõi khi hoàn thành (TaskNote -> -1) và hỗ trợ thẻ đóng màu </c>, </color> trong Engine.dll để hết hiển thị chữ </c> dư
+- 08/12 20:20: Sửa lỗi thú cưỡi Vũ Sĩ (ysx01..ysx08) và thú cưỡi tầng 8 bị xoay tròn do header SPR ghi Directions=1, tự chuẩn hóa về 8 hướng trong SetHorsePartSpr
+- 08/12 21:02: Chuyển hướng xoay NPC khi đối thoại sang cục bộ phía Client (Server giữ nguyên hướng mặc định 6 giờ để acc khác, relog hoặc chuyển map luôn thấy NPC đúng hướng gốc)
+- 08/12 21:33: Cap nhat toa do nhiem vu trong scripts.pak.
+- 08/12 21:34: Thợ Đồng: thêm menu Thuộc tính trang bị (Mua Phong Thần Chi Tiễn 1/5/10 cái & Đục Thêm Lỗ tỷ lệ 5%, phí 1 Phong Thần Chi Tiễn + 200 vạn lượng)
+- 08/12 21:34: Giới hạn số lỗ trang bị: Mũ/Thắt lưng/Giày mặc định 2 lỗ (+1 lên 3 lỗ khi có Tăng thêm lỗ), Vũ khí/Giáp/Phi phong mặc định 3 lỗ (+1 lên 4 lỗ), Thú cưỡi mặc định 4 lỗ
+- 08/12 21:55: Cap nhat toa do nhiem vu trong scripts.pak.
+- 08/12 21:56: Thợ Đồng - Đục Thêm Lỗ chuẩn bản gốc: chọn Đục Thêm Lỗ -> Xác định mở túi đồ + con trỏ cái búa -> gõ trực tiếp vào trang bị -> bảng xác nhận (bấm Xác định hoặc Enter), thất bại giữ nguyên cái búa để gõ tiếp, thành công tắt búa (chuột phải/ESC để hủy)
+- 08/12 22:07: Thợ Đồng - Đục Thêm Lỗ: đổi con trỏ sang hình cái búa vàng riêng (bua_duc_lo.cur) thay vì con trỏ bàn tay Sửa đồ
+- 08/12 22:16: Cap nhat toa do nhiem vu trong scripts.pak.
+- 08/12 22:17: Sửa lỗi lưu nhân vật (nhân vật đang sử dụng / rollback khi tắt SV) sau Đục Thêm Lỗ bằng cách đồng bộ Goddess/Bishop/GameServer/Relay
+- 08/12 22:17: Vũ khí mặc định 4 lỗ như Thú cưỡi (chỉ trang bị cần Đục Thêm Lỗ)
+- 08/12 22:17: Đổi màu Tăng thêm lỗ (vàng) và Số lỗ đục (xanh ngọc) cho dễ nhìn
+- 08/12 22:40: Cap nhat toa do nhiem vu trong scripts.pak.
+- 08/12 22:40: Đổi màu Tăng thêm lỗ và Số lỗ đục sang đúng màu cam đào chuẩn VNG RGB(248,204,176)
+- 08/12 22:40: Gọn menu Thợ Đồng: bỏ dòng Thuộc tính trang bị trùng với Tăng thuộc tính, đặt thẳng Đục Thêm Lỗ và Mua Phong Thần Chi Tiễn trên menu chính
+- 09/12 00:09: Tool Admin: thêm chế độ Chuẩn Cụm 2017 (bật mặc định) ẩn toàn bộ Tinh Quân/Tiên-Ma Cấp 6-10 và bản cũ trùng tên, tự chọn bản chuẩn chỉ số cao nhất và gắn nhãn [Tăng thêm lỗ]
+- 09/12 00:21: Tool Admin: sửa lọc Phái tự động hiện kèm đồ Chung (Giày, Thắt lưng dùng chung mọi phái) và gom đủ 5 món cho các bộ Thần Binh Thương Khung / Tinh Quân Tiên-Ma
+- 09/12 00:32: Tool Admin: chế độ Chuẩn Cụm 2017 ẩn thêm các bản (+1)..(+12) và trang bị nhiệm vụ cho danh sách gọn sạch
+- 09/12 00:44: Tooltip trang bị bộ: bỏ biểu tượng ngôi sao xanh trên các dòng thuộc tính bộ và đổi màu dòng bộ khi kích hoạt sang màu vàng chuẩn bản gốc
+- 09/12 01:06: Thăng cấp trang bị: giữ nguyên Đẳng cấp yêu cầu và không tăng/thêm Đẳng cấp Tiên Ma
+- 09/12 01:06: Đổi nhãn thăng sao trang bị phòng ngự sang Thăng cấp tinh lực X lần đúng chuẩn bản gốc
+- 09/12 01:28: Xích Tùng Tử (thăng sao đồ mới +7..+12): ô tick tự nhận và hiển thị đúng Trang Tinh/Khí Tinh/Trang Nguyên/Khí Nguyên (Tinh Hoa) và tự rút từ hành trang, không cần bỏ lên ô bát quái
+- 09/12 09:18: Tool Admin: gom đủ 5/5 món cho toàn bộ 67 bộ trang bị 4 hệ phái (bổ sung Cách Giáp, Hộ Yêu, Mâu, Lữ, tiền tố Tử Lôi; sửa Khai Thiên Khôi / Cửu Tuyệt Lăng Thiên Khôi; ẩn thêm đồ (N.v))
+
+- 09/12 09:50: Sửa lỗi lệch chuột khi bấm phím  mở rộng khung Chat bên phải (cộng s_nPTDockExtraWidth vào scrW khi quy đổi tọa độ chuột trong Wnds.cpp)
+- 09/12 09:57: Tool Admin: sửa đúng cổng kiểm tra trạng thái 5 dịch vụ Server (AccountServer 5002, Bishop 5622, Goddess 5001, GameServer 6666, PhongThanRelay 5003) để hiện xanh Đang hoạt động
+- 09/12 12:16: Kiem tra DAT - dong goi.
+
+Tong so file trong goi:
+18
