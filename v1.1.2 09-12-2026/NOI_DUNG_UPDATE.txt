@@ -1,0 +1,14 @@
+﻿UPDATE v1.1.2 09-12-2026
+
+- 09/12 12:51: Tool Admin: nhúng sẵn special_equip_catalog.tsv vào trong PhongThanAdmin.dll để mọi máy đều hiện đủ Pháp Bảo, Ngọc Bội, Thần Ấn, Pháp Khí mà không cần chép file lẻ
+- 09/12 18:00: Sửa Ngũ Sắc Hồn Chú thuộc tính STCB giới hạn tối đa 11% (7-11%), vẫn tương thích đồ cũ trong DB
+- 09/12 21:00: Sửa Tụ Linh Châu (+5 Linh lực cho Thần Thú), bổ sung ghép/thăng cấp Pháp Bảo Tiên Ma tại Tào Bảo (Bất Chu Thiên Quan), ẩn ô đá tăng tỷ lệ khi thăng cấp Pháp Bảo (100%)
+- 09/12 22:00: Bổ sung điều kiện kích hoạt Thái Hư Linh Khế (cấp 90 + 5 Đột Phá Đơn) với khung TIN TỨC chuẩn
+- 09/12 22:46: Đục lỗ & Khảm nạm chuẩn bản gốc (chưa đục lỗ thì ẩn Số lỗ đục; đục xong hiện Số lỗ đục(đã khảm/đã đục); vẽ lỗ & ngọc khảm trên ảnh xem trước tooltip; đồ trắng/xanh lẻ/ngựa trắng shop không có lỗ; búa Tăng thêm lỗ Thợ Đồng chỉ áp dụng nhóm Tinh Quân, Thần Binh, Thánh; mở trang trí lỗ/khảm ngọc cho đồ khóa giao dịch)
+- 09/12 23:30: Bổ sung Hệ thống Đạo Hữu (Giai đoạn 1 — dữ liệu tại Server\RuntimeData\DaoHuu)
+- 10/12 08:55: Đổi Mài Ngọc & Quái Phù tại Lôi Chấn Tử sang con trỏ búa + nhấn Enter liên tục đến khi đạt chỉ số Tối đa tự dừng
+- 10/12 09:00: Fix lỗi nhiệm vụ Giáo Huấn (Ngưu Sát ở Đồng Quan), Khảo Nghiệm Ngọc Hư (hạ Yểm Hỏa ở Thủ Dương Sơn) và Tịnh Hóa Phù (Sơn Xuyên Liễu tiêu thụ đúng 1 phù/lần)
+- 10/12 09:40: Fix Cổng Nam Thiên Môn luôn vào khu thành nhỏ bên trong Bất Chu Thiên Quan, nói chuyện Tiếp Dẫn Đạo Nhân ra đúng Khu Tiên / Khu Ma theo nhánh đã chọn
+
+Tong so file trong goi:
+11

@@ -1,0 +1,31 @@
+# Ten(TCVN3)|Phai(0:Giap,1:Dao,2:DiNhan,3:VuSi)|GioiTinh|CapKhoiDau|ThanhKhoiDau
+Th¸i HuyÒn Tû|1|0|55|1020
+Thanh V©n Tö|1|0|42|1020
+BÝch Dao Nhi|2|1|36|1020
+HuyÒn Vò Gi¸p|0|0|48|1021
+L¨ng Tiªu KiÕm|0|0|62|1020
+Ngäc H­ Ch©n|1|0|68|1003
+B¹ch H¹c Tiªn|2|1|38|1020
+L«i ChÊn §ao|0|0|52|1021
+TuyÕt Dao Tiªn|1|1|34|1003
+Ph­îng Vò C¬|2|1|44|1020
+Tr­êng Sinh Tö|1|0|58|1020
+Thiªn C­¬ng|0|0|64|1021
+Tö Vi §¹o Nh©n|1|0|72|1003
+Cöu Thiªn HuyÒn|2|1|60|1020
+B¸ V­¬ng Th­¬ng|0|0|45|1002
+Phong L«i Vò|3|0|50|1020
+Linh Lung Ngäc|2|1|28|1020
+Háa V©n ThÇn|1|0|66|1021
+V©n Trung Tö|1|0|75|1003
+Kim Quang Gi¸p|0|0|32|1002
+Ngäc N÷ T©m|2|1|26|1020
+HuyÒn Minh S­|1|0|40|1021
+D­¬ng Gia T­íng|0|0|54|1020
+Thiªn S¸t Vò|3|0|35|1004
+Minh NguyÖt C¬|1|1|30|1020
+Thanh Long §ao|0|0|46|1021
+B¹ch Liªn Hoa|2|1|24|1020
+U Minh Quû Vò|3|0|56|1004
+TiÓu Phµm|0|0|22|1002
+Lôc TuyÕt Kú|1|1|50|1003
