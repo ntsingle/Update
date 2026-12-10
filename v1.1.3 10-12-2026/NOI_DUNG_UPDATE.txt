@@ -1,0 +1,12 @@
+﻿UPDATE v1.1.3 10-12-2026
+
+- 10/12 10:18: Sửa Auto game phím Alt+D: đứng yên đánh tại chỗ liên tục bằng kỹ năng chuột phải giống nhấn giữ chuột phải
+- 10/12 10:32: Sửa lỗi mini bản đồ không cập nhật vị trí nhân vật sau khi kéo/đóng bản đồ lớn (Tab)
+- 10/12 11:06: Cap nhat toa do nhiem vu trong scripts.pak.
+- 10/12 14:56: Sửa Auto Alt+A/S/D: không tự tắt Auto khi bấm chuột lên màn hình, bật/tắt chủ động bằng Alt+A/S/D.
+- 10/12 14:56: Fix kinh nghiệm Tiên Ma
+- 10/12 15:15: Thêm thăng cấp, danh vong Tiên-Ma vào Túi Tân Thủ, Tool Admin.
+- 10/12 15:40: Fix một số lỗi phát sinh.
+
+Tong so file trong goi:
+8
