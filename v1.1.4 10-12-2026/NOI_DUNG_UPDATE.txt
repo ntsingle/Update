@@ -1,0 +1,19 @@
+﻿UPDATE v1.1.4 10-12-2026
+
+- 10/12 17:22: Sửa lỗi Thần Ấn (và vật phẩm có mã Series VNG 2000/3000/4000/5000) bị tàng hình trong hành trang F4 hoặc báo không tạo được khi phát bằng Tool Admin.
+- 10/12 17:42: Cập nhật Tool Admin (PhongThanAdmin.exe + special_equip_catalog.tsv): chuẩn hóa tham số Series > 255 khi phát đồ và bỏ 6 dòng Thần Ấn trùng không có trên Server.
+- 10/12 18:01: Sửa UI mở rộng ngăn hành trang F4 chuẩn VNG (khung vàng TIN TỨC, chữ màu xanh/đỏ, nút Xác định/Hủy, nhấn Enter xác nhận ngay, bật hộp thoại TIN TỨC thông báo khi thiếu vật liệu & Xu); bổ sung phím Enter/Esc cho hộp thoại xác nhận chung.
+- 10/12 18:24: Ngọc Bội, Thần Ấn, Pháp Khí dùng chung Nhân Giới - Tiên Ma (luôn hiển thị và giữ chỉ số ở cả 2 tab); 9 ô trang bị còn lại trên tab không kích hoạt phủ mờ chuẩn VNG.
+- 10/12 19:41: Sửa lỗi không nâng cấp được 8 vũ khí Tuyệt Thế Thần Binh (Không Linh Phủ, p=288/290/291/294/296/297/302/303) bằng Ngũ Quang Thạch do bảng công thức VNG ghi nhầm mã 2889/2909/2949/2969/3029 thay vì 3019.
+- 10/12 19:53: Cải thiện thuật toán tìm đường tự động: giữ khoảng cách né tường/góc cua 1-2 ô (vẫn đi qua cầu/cổng hẹp), chống cắt góc sát vật cản khi đi thẳng, nới bán kính qua khúc cua và tự lách khỏi góc khi bị vướng.
+- 10/12 23:11: Đồng bộ catalog Tool Admin (wa2_give_catalog.tsv): đổi tên Lệnh Bài CS7/CS8 thành Lệnh Bài Chuyển Sinh 7/8 và bỏ bản Lệnh Bài Chuyển Sinh 6 cũ dư (3-5297).
+- 10/12 23:24: Sửa kích hoạt bộ trang bị 6 dòng (Thần Binh): mang 3 món kích hoạt 4 dòng, 4 món -> 5 dòng, 5 món -> 6 dòng; đổi nhãn "Công lực: xxx" thành "Công lực trang bị: xxx".
+- 10/12 23:38: Sửa lỗi không đục lỗ được trang bị Cam/Vàng/Lục/Hồng đơn lẻ và trang bị có dòng Tăng thêm lỗ (như <Nguyệt>Kháng Long Kết).
+- 11/12 08:45: Cap nhat toa do nhiem vu trong scripts.pak.
+- 11/12 10:36: Làm lại hệ thống Bày bán, Giao dịch
+- 11/12 13:36: Fix lỗi Pháp Bảo cường hóa bị thất bại.
+- 11/12 18:33: Đổi Chỉnh lý tất cả túi đồ thành Chỉnh lý duy nhất trên túi đồ đang mở.
+- 11/12 18:45: Đang dựng lại hệ thống, Tạm ngừng Update 1 thời gian. (Nếu có lỗi sẽ làm bản fix nhỏ)
+
+Tong so file trong goi:
+8
