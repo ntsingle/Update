@@ -1,6 +1,6 @@
 UPDATE v1.1.5 12-12-2026
 
-- 12/12 15:53: Sửa chỉ dẫn nhiệm vụ Tiên Ma tại Bất Chu Thiên Quan. Sổ nhiệm vụ Liên Hoa Thần Đăng ghi đúng Hộ Sứ theo phe và chỉ về Đắc Kỷ (244/206) khi trả nhiệm vụ. Sửa hướng dẫn vị trí Linh Xà ở Bất Kỳ Nhi Ngộ.
+- 12/12 22:27: Khôi phục nội dung nhiệm vụ và vị trí NPC/quái theo v1.1.3, gồm Chính Tuyến, Tân Thủ, Kế Tục và chỉ dẫn Tiên Ma.
 
 Tong so file trong goi:
-1
+2

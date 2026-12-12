@@ -1,1 +1,2 @@
-385ab2ad0543e6aa4795322296666bf51950cc61095dbe286182418573f5481f  Server\Data\scripts.pak
+fdd4c01f85338ab374a1f271ca1d3727dc870f81f60bd85e520c2b3f84d7eca8  Server/Data/nps_pos.dat
+303ebb52a2a5fda98c51a7dc4487eb516b250695a25d46a1c942dfddbae9ae37  Server/Data/scripts.pak
