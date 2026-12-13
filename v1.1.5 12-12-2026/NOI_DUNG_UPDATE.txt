@@ -6,6 +6,7 @@ UPDATE v1.1.5 12-12-2026
 - 13/12 16:56: Căn lại tư thế ngồi của Đạo Sĩ trên Thần Thú Phần Linh theo tám hướng khi đứng yên, di chuyển và chiến đấu.
 - 13/12 17:10: Sửa lỗi bấm dùng Tụ Hồn Châu thường. Nhân vật đủ điều kiện Chuyển Sinh được cộng 1 điểm vào từng chỉ số Sức Mạnh, Thân Pháp, Thể Chất và Ngộ Tính. Khi đã hết lượt, game báo rõ và giữ lại vật phẩm.
 - 13/12 17:43: Tụ Hồn Châu thường mở thêm 20 lượt sau mỗi lần Chuyển Sinh 1–6, tối đa 120 viên. Tụ Hồn Châu Cấp 1 mở 20 lượt ở Chuyển Sinh 7 và thêm 20 lượt ở Chuyển Sinh 8, tối đa 40 viên. Số viên Cấp 1 đã dùng từ bản trước được tính vào giới hạn.
+- 13/12 22:09: Sửa xuống dòng trong tooltip trang bị. Cột Phù Thạch tự nới theo nội dung để giữ nguyên dòng thuộc tính và phần Tăng thêm khi cửa sổ đủ rộng.
 
 Tong so file trong goi:
-4
+5
