@@ -1,0 +1,19 @@
+﻿PHONG THẦN OFFLINE — BẢN CẬP NHẬT v2.0.0 (15/12/2026)
+
+1. Thay đổi
+- Người chơi đang dùng bản v1.x chỉ cần bấm Cập nhật 1 lần: Launcher sẽ tự động nâng cấp các gói dữ liệu lớn (mất ~10–15 giây), giữ nguyên 100% tài khoản và nhân vật cũ.
+- Tối ưu dung lượng gói phongthan.pak và tách riêng spr_patch.pak (gỡ bỏ patch.pak cũ).
+
+2. Giao diện & Hệ thống game
+- Làm lại Bát Bảo Các (F2) chuẩn bản gốc VNG: khung chọn phát sáng, nhãn Mới/Nóng/Giới thiệu, gạch đỏ giá gốc khi giảm giá, đủ 3 nút Nhận vật phẩm / Nạp thẻ / Thông bảo (đổi 1 KNB = 15 Tiền đồng), ô tìm kiếm hỗ trợ gõ tiếng Việt, tooltip 2 ô tiền đồng và hộp thoại Mua chuẩn.
+- Hoàn thiện Chuyển Sinh 1–8, biến thân CS7/CS8 đầy đủ 4 hệ phái và hiển thị danh hiệu (chọn danh hiệu tại F3).
+- Cập nhật màn hình thông báo phiên bản v2.0.0 ("Phong Thần Offline phiên bản miễn phí.").
+- Sửa hoạt ảnh tốc đánh Giáp Sĩ mốc >= 351%, tối ưu tốc độ thi triển kỹ năng Dị Nhân, sửa dẫn đường bản đồ và hiển thị NPC ở bản đồ lớn.
+
+3. Nhiệm vụ & NPC
+- Đồng bộ chuẩn hóa tên và vị trí toàn bộ 147 NPC; khắc phục Nguyên Hồn Chân Nhân (Hồn Chú), Lôi Chấn Tử, Trấn Nguyên Đại Tiên (hiển thị tiến độ Alt+N / F11), Cổng Trời Trần Đường, chuỗi Tiên Ma và Liên Hoa Thần Đăng chuẩn vị trí bản gốc.
+- Khôi phục đầy đủ chức năng Bào Thương, Kỹ Năng Sống, Chính tuyến & Phụ tuyến 4 hệ phái.
+
+4. Launcher & Công cụ
+- Cập nhật Launcher giao diện chuẩn kèm tự động nâng cấp dữ liệu V2.
+- Cập nhật Tool Admin bản phát hành ổn định.
