@@ -1,0 +1,18 @@
+﻿PHONG THẦN OFFLINE — BẢN CẬP NHẬT v2.0.1 (15/12/2026)
+
+- Sửa lỗi nhiệm vụ Chính tuyến Tiên Ma bị mất hiển thị trên bảng Alt+N / F11 khi thoát game vào lại.
+- Sửa lỗi dòng 'Hoàn thành ...' của Chính tuyến Tiên Ma còn kẹt lại trên bảng Alt+N sau khi đã trả xong nhiệm vụ (tự dọn luôn cho nhân vật cũ khi đăng nhập lại).
+- Sửa hiển thị dòng 'Yêu cầu Tiên Ma' trên trang bị đúng tên phe như bản gốc (Tiên / Ma thay vì số 2 / 4) và ẩn dòng này đối với trang bị dùng chung (mã 6 / 7).
+- Sửa lỗi mất lá cờ đánh dấu điểm đến trên bản đồ nhỏ / bản đồ Tab (dùng đúng cờ bản gốc Phong Thần \Spr\Ui4\小地图\小旗子.spr).
+- Tối ưu mạnh tốc độ tìm đường ở xa (chuyển A* sang bảng phẳng O(1), đệm địa hình theo mảng, giảm thời gian vẽ tuyến đường ở bản đồ lớn/mê cung từ vài giây xuống gần như tức thì).
+- Sửa lỗi Công lực trang bị bị rơi về cấp 0 khi nâng cấp lên +13/+14/+15 (nối tiếp đúng cấp số bảng VNG cho +13..+15) và bổ sung đầy đủ Công lực của Ngọc, Quái Phù, Lỗ kích hoạt và Quái Vị Bát Quái (đồng bộ cả Client tooltip/F3 và Server bảng xếp hạng).
+- Chỉnh lại lớp nền mờ xám của các ô trang bị trên tab Nhân giới / Tiên Ma không kích hoạt ở khung F4 giống đúng màu bản gốc VNG.
+- Chuẩn hóa lại toàn bộ hệ thống 11 Boss Hoàng Kim đúng giờ, cấp độ, bản đồ, tọa độ, thông báo toàn máy chủ (bỏ 3 điểm hồi sinh tĩnh sai lịch cũ, tách chuẩn quy tắc rơi đồ cho tổ đội/người gây sát thương cao nhất và tính hoàn thành nhiệm vụ theo đòn kết liễu cho Bàn Cổ, Đại Điêu, Di Long).
+- Làm lại toàn bộ menu Quân Sư (Cao cấp) tại 3 làng Tân Thủ giống chuẩn bản gốc VNG (bỏ hoàn toàn chức năng phát/bán Cánh tự chế; giữ đúng 6 nút Tu luyện, Chuyển tiếp, Trò chuyện, Cánh/Thú cưỡi/Phi Tước, Tìm hiểu 6 nguyên liệu, và ĐiểmNhânNghĩa kèm Xem/Đổi Phất Vân Cẩm Thường & Khôi nghĩa/Tìm hiểu).
+- Sửa lỗi mất kích hoạt Vô Tự Thiên Thư (Mật Tịch / Yếu Quyết tại Nữ Oa Nương Nương) và Ấn Gộp Nghĩa Tử do lệch đường dẫn script gốc trong IBItem.txt / magicscript.txt; đồng thời sửa dòng trạng thái ở Nữ Oa hiển thị đúng trạng thái đã kích hoạt.
+- Bổ sung nhóm 'Thành thị & Thôn trấn' (Triều Ca, Tây Kỳ, Diêu Trì, Phong Thần Đài, 3 làng Tân Thủ) ngay đầu menu Di Ngoại Phù để phù thành nhanh.
+- Hoàn thiện hệ thống Vạn Tiên Trận (Thổ / Thủy / Hỏa / Phong / Huyễn) theo chuẩn tamgioipt.vn: tự động mở đủ cả 5 cửa trận (8 bản đồ) đúng 5 khung giờ 10h, 13h, 18h, 21h, 23h (5 phút báo danh + 30 phút đánh = 35 phút, thông báo toàn máy chủ), nối lại NPC Thiên Hùng tại Triều Ca (196/184) nhận/trả nhiệm vụ ngày (30 lượt/ngày, X2 kinh nghiệm Thứ Ba) kèm mua Thổ Linh Phù & rút Thăm May Mắn, sửa bí kíp Vũ Sĩ rớt từ Thông Thiên Giáo Chủ và cập nhật đúng hướng dẫn ghép Linh Phù (2 -> 1, 100%) tại Xích Tùng Tử - Diêu Trì.
+- Sửa lỗi không thể xếp chồng vật phẩm cùng trạng thái khóa vĩnh viễn (ví dụ Mảnh Hoàng thủy tinh khóa) cả khi gộp tay lẫn tự động cộng dồn trong hành trang F4 (vẫn giữ nguyên bảo vệ không gộp đồ khóa vào đồ không khóa).
+- Cho phép sử dụng nguyên liệu và trang bị Khóa vĩnh viễn khi đục lỗ, trang trí lỗ, khảm/mài ngọc (Lôi Chấn Tử) và ép/nâng cấp trang bị, hợp thành nguyên liệu (Xích Tùng Tử).
+- Sửa lỗi không thể trang bị 120 cây Cung Vũ Sĩ (Long Tích Cung Bản đặc biệt, Nhiếp Hồn Cung, Càn Khôn Cung, Thượng Cổ Nhiếp Hồn Cung...) và 33 Thú cưỡi cuối bảng do vượt quá giới hạn dòng bảng ngoại hình VNG_*Part.txt.
+- Sửa lỗi bộ cài mới PhongThan.exe báo 'A parameter cannot be found that matches parameter name BootstrapInstall' ở bước 90% chạy OneClick-Setup.ps1.
