@@ -33,3 +33,5 @@
 - Linh Thú: hoàn thiện bảng Đổi tên + chọn màu và bảng Log 4 tab (Thường, Ủy thác, Cá nhân, Đội ngũ) chuẩn giao diện VNG.
 - Tối ưu hiệu năng F3: sửa triệt để lỗi tụt FPS / giật lag khi mở bảng Trạng thái (cache công lực khảm ngọc, tra bảng nâng cấp O(1), không nạp lại chân dung mỗi khung hình).
 - Sửa lỗi NPC Lý Tịnh (Trần Đường 193/207) và Thuyền Phu (Trần Đường 230/174) bấm nói chuyện bị đóng hộp thoại ngay không làm được nhiệm vụ Chính tuyến (do sai PTML_TEMPLATE 190 -> 192 và 156 -> 197 so với dữ liệu bản đồ).
+- Sửa lỗi kẹt nhân vật khi thoát game sau khi đổi tên Linh Thú (đồng bộ biên dịch lại GameServer.exe, Goddess.exe, Bishop.exe, PhongThanRelay.exe theo cờ đổi tên & màu Linh Thú mới; đồng thời thêm hộp thoại THÔNG TIN hỏi xác nhận trước khi đổi tên Linh Thú).
+- Sửa lỗi Tool Admin hiện trùng nhân vật ảo (cấp/phái khác) do bot Đạo Hữu dùng lại ô nhân vật cũ chưa xóa Name/AccountName khi thoát và chưa lọc bỏ bot trong GetFirstPlayerInAll / FindNamePlayer.
