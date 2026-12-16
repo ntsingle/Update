@@ -27,3 +27,9 @@
 - Sửa lỗi bộ trang bị Bàn Long (15 món Giáp / Hộ Giáp / Đạo Bào / Liên / Cân / Yêu Đái / Hài / Lý / Chiến Ngoa / Khôi / Quán / Trụ / Phi Phong / Lệnh / Kết) và vũ khí Vô Lượng hiển thị sai 'Đẳng cấp yêu cầu' thành số âm / hàng tỷ (do bảng gốc ghi Min > Max = 0 gây tràn số ngẫu nhiên); tự khôi phục đúng cấp yêu cầu 112–120 ngay cả với đồ đã có trong rương khi đăng nhập lại.
 - Mở nâng cấp từ +12 lên +15 tại Xích Tùng Tử cho toàn bộ các bộ Bàn Long (261–263) và các bộ trang bị +12 khác bị thiếu dòng công thức (12,13,14) trong bảng gốc (dùng đúng nguyên liệu, phí và quy tắc chỉ số VNG theo từng loại trang bị).
 - Mở đục lỗ 1–4 và trang trí lỗ tại Lôi Chấn Tử cho 4 vũ khí Công Trạng (Khấp Long Đao, Cô Vấn Kích, Thiên Nhẫn Kiếm, Xá Sinh Việt — trước đây bị loại trừ trong bảng đục lỗ gốc PAK).
+- Căn lại đúng tâm hiệu ứng hào quang bộ Bàn Long (3 trạng thái 130 / 131 / 132 cho Giáp Sĩ, Đạo Sĩ, Dị Nhân — trước đây lệch sang phải ~53px do tệp SPR gốc đặt Center=(0,0)).
+- Linh Thú: mở khóa chức năng theo Linh Lực (Tự nuôi, Tu luyện 100, Linh Nhãn 150, Hộ chủ 200) ngay cả khi còn là Trứng Linh Thú.
+- Linh Thú: tên mặc định chỉ hiển thị tên nhân vật chữ trắng; khi đổi tên mới hiện [Tên danh sách] Tên nhân vật theo màu đã chọn (tốn 2 Tướng Quân Lệnh, hiện bảng THÔNG TIN chuẩn VNG nếu chưa đủ).
+- Linh Thú: hoàn thiện bảng Đổi tên + chọn màu và bảng Log 4 tab (Thường, Ủy thác, Cá nhân, Đội ngũ) chuẩn giao diện VNG.
+- Tối ưu hiệu năng F3: sửa triệt để lỗi tụt FPS / giật lag khi mở bảng Trạng thái (cache công lực khảm ngọc, tra bảng nâng cấp O(1), không nạp lại chân dung mỗi khung hình).
+- Sửa lỗi NPC Lý Tịnh (Trần Đường 193/207) và Thuyền Phu (Trần Đường 230/174) bấm nói chuyện bị đóng hộp thoại ngay không làm được nhiệm vụ Chính tuyến (do sai PTML_TEMPLATE 190 -> 192 và 156 -> 197 so với dữ liệu bản đồ).
