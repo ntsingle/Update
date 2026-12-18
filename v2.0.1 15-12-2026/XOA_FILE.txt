@@ -1,0 +1,4 @@
+# v2.0.1: don tan du SuDo2008 va thu muc RuntimeData\events cu
+Server\SuDo2008Startup.ini
+Server\RuntimeData\SuDo2008
+Server\RuntimeData\events
