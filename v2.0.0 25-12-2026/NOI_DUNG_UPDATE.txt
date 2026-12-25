@@ -1,3 +1,3 @@
-Phiên bản: v2.0.0 — 25-12-2026
+﻿Phiên bản: v2.0.0 — 25-12-2026
 
 - Giao diện Launcher tối giản mới (PhongThan.exe)
