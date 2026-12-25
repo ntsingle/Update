@@ -1,3 +1,6 @@
 Phiên bản: v2.0.1 — 25-12-2026
 
 - Sửa lỗi 'Máy chủ đã đầy hoặc đang bảo trì!' do xung đột giới hạn.
+- Sửa lỗi Chuyển Sinh báo chưa đủ điều kiện dù đủ cấp, nguyên liệu và ô trống (nhận nguyên liệu khóa từ sự kiện, báo rõ lý do cụ thể khi thiếu).
+- Sửa Linh Phù Chính Tuyến (Bàn Cổ, Thông Thiên, Dương Tiễn, Giao Long) hoàn thành đúng nhiệm vụ và dùng được từ thanh phím tắt.
+- Cập nhật kết nối LAN Radmin mới.
