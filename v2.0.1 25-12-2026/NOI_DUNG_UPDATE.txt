@@ -6,3 +6,4 @@ Phiên bản: v2.0.1 — 25-12-2026
 - Cập nhật kết nối LAN Radmin mới.
 - Sửa lỗi font và căn dòng tên cụm máy chủ ở màn hình chọn server.
 - Sửa lỗi Server tự ngắt báo bảo trì ngẫu nhiên do đọc license.lease trượt khi đang ghi/quét antivirus và rút ngắn nhịp gia hạn license trên Launcher xuống 5 phút.
+- Sửa lỗi nhân vật cũ có dữ liệu lớn (>64 KB) báo bảo trì khi vào game (sửa kiểm tra kết quả gửi mảnh trong Bishop và thêm ghép mảnh gói gắn nhân vật trong GameServer).
