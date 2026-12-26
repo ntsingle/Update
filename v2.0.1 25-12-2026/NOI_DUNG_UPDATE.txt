@@ -4,3 +4,5 @@ Phiên bản: v2.0.1 — 25-12-2026
 - Sửa lỗi Chuyển Sinh báo chưa đủ điều kiện dù đủ cấp, nguyên liệu và ô trống (nhận nguyên liệu khóa từ sự kiện, báo rõ lý do cụ thể khi thiếu).
 - Sửa Linh Phù Chính Tuyến (Bàn Cổ, Thông Thiên, Dương Tiễn, Giao Long) hoàn thành đúng nhiệm vụ và dùng được từ thanh phím tắt.
 - Cập nhật kết nối LAN Radmin mới.
+- Sửa lỗi font và căn dòng tên cụm máy chủ ở màn hình chọn server.
+- Sửa lỗi Server tự ngắt báo bảo trì ngẫu nhiên do đọc license.lease trượt khi đang ghi/quét antivirus và rút ngắn nhịp gia hạn license trên Launcher xuống 5 phút.
