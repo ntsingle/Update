@@ -7,3 +7,5 @@ Phiên bản: v2.0.1 — 25-12-2026
 - Sửa lỗi font và căn dòng tên cụm máy chủ ở màn hình chọn server.
 - Sửa lỗi Server tự ngắt báo bảo trì ngẫu nhiên do đọc license.lease trượt khi đang ghi/quét antivirus và rút ngắn nhịp gia hạn license trên Launcher xuống 5 phút.
 - Sửa lỗi nhân vật cũ có dữ liệu lớn (>64 KB) báo bảo trì khi vào game (sửa kiểm tra kết quả gửi mảnh trong Bishop và thêm ghép mảnh gói gắn nhân vật trong GameServer).
+- Sửa chức năng xóa lẻ trong Túi tân thủ cho phép xóa vật phẩm nhiệm vụ (vẫn bảo vệ Tiền Đồng, KNB, Túi tân thủ và khi dùng xóa toàn bộ túi đồ).
+- Giới hạn nâng cấp Nhân giới qua Túi tân thủ và lệnh quản trị ở mức tối đa cấp 120.
