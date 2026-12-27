@@ -9,3 +9,24 @@ Phiên bản: v2.0.1 — 25-12-2026
 - Sửa lỗi nhân vật cũ có dữ liệu lớn (>64 KB) báo bảo trì khi vào game (sửa kiểm tra kết quả gửi mảnh trong Bishop và thêm ghép mảnh gói gắn nhân vật trong GameServer).
 - Sửa chức năng xóa lẻ trong Túi tân thủ cho phép xóa vật phẩm nhiệm vụ (vẫn bảo vệ Tiền Đồng, KNB, Túi tân thủ và khi dùng xóa toàn bộ túi đồ).
 - Giới hạn nâng cấp Nhân giới qua Túi tân thủ và lệnh quản trị ở mức tối đa cấp 120.
+- Sửa màu tên nhân vật cấp 200 hiển thị đúng màu PK khi bật chế độ PK (giữ vàng viền đỏ khi tắt PK), đồng bộ thông báo thời gian chờ đổi PK thật từ server và sửa lỗi lưu trạng thái khóa PK.
+- Sửa sai ID mẫu NPC Bà Mụ (457) và Nghĩa Tử (162) ở Phong Thần Đài khiến các nút Nhận LBNT / Nghĩa Tử 1 báo lỗi.
+- Chuyển vùng lưu task Nghĩa Tử 1/2 sang 4250..4298 (trước đó dùng 4850..4898 đụng các task hệ thống đang dùng như 4858..4860, 4881..4887 khiến toàn bộ nhân vật không thể dùng Nghĩa Tử / Nhận LBNT).
+- Chuẩn hóa Tịnh Hóa Linh Thú & Hỗn Độn Phù (random thuộc tính 4..6 chính / 1..3 phụ, tặng ngẫu nhiên 1 kỹ năng +1 cấp theo hệ phái khi Tịnh Hóa lần 1, Hỗn Độn Phù tẩy điểm Tịnh Hóa về 0 và roll lại thuộc tính mà giữ nguyên kỹ năng, cập nhật tooltip F3 Linh Thú).
+- Cân chỉnh nhịp rung vũ khí tốc đánh cao (351..500%: 80ms, >=501%: 67ms mỗi nửa chu kỳ) khớp video gốc.
+- Sửa lỗi treo ở màn hình 'Đang đăng nhập trò chơi...' với nhân vật dữ liệu lớn (>64 KB): truyền RequestId khi Goddess chia mảnh 0xF7 và sửa Bishop nhận diện đúng gói chia mảnh 0xF7 từ Goddess.
+- Sửa lỗi văng game (null-pointer) khi mở sạp hàng bày bán của người khác (UiPlayerShop::OpenWindow gọi UiCloseWndsInGame trước khi khởi tạo để tránh tự đóng và xóa danh sách g_cSellItem); sửa đơn vị tiền tệ sạp người chơi về Lượng và bổ sung kiểm tra biên trong CoreShell.
+- Thêm nhiệm vụ Liên Hoàn tại Công Tử Hữu Huy ở Phong Thần Đài (195/198). Mỗi ngày nhận tối đa 55 lượt. Nhận cần 1 Đồng Bảo An, đổi cần 1 Tiền Đồng, hoàn thành ngay cần 2 Tiền Đồng. Hủy mất 70 vạn lượng, mất lượt và tính lại chuỗi thưởng từ đầu.
+- Theo dõi 6 dạng yêu cầu trên F11 và cờ NPC. Thưởng 100.000, 200.000 hoặc 300.000 kinh nghiệm mỗi lượt theo chuỗi. Hoàn thành 55 lượt liên tiếp trong ngày nhận thêm 1 trong 9 phần quà. Khi hành trang đầy, giữ lại lượt và phần quà để nhận lại.
+- Auto phím I dùng chung hai tab Tự động hồi phục và Tự động mua thuốc cho các hệ phái. Cho chọn 11 loại hồi sinh lực và 11 loại hồi nội lực, giữ riêng điểm của 6 phương án. Chỉ tự mua thuốc thường.
+- Tab Tự động đánh hiện kỹ năng theo Giáp Sĩ, Đạo Sĩ, Dị Nhân hoặc Vũ Sĩ. Dị Nhân có 11 lựa chọn triệu hồi và hai ngưỡng Bổ Tâm Chú. Vũ Sĩ chọn một kỹ năng hỗ trợ đã học. Nhấp chuột phải vào tab để mở hoặc ẩn hào quang và buff chuyển sinh.
+- Auto phím I nhận đúng cấp Hoán Chú của bốn hệ phái. Khi Phúc Trạch Thiên Hựu có hiệu lực, Bổ Tâm Chú tăng lượng hồi máu cho thú do chính Dị Nhân triệu hồi.
+- Tắt Tự động đánh sẽ ngừng phát bùa cuối do Auto chọn. Linh Long không tự bật lại bùa ngay sau khi dừng. Cả ba chế độ đánh đều bị chặn trong vùng an toàn và tự dừng khi nhân vật đi vào vùng này.
+- Xóa chức năng nhận đồ (Thêm trang bị / Thêm vật phẩm) trong Túi Tân Thủ và khóa hàm PTB_PickerAllowed ở phía server (giữ nguyên các mục Cấp độ, Kỹ năng, Tiền, Danh vọng, Xóa item và công cụ GM/Admin).
+- Linh Long ở F3 hoạt động độc lập với Auto phím I và không tự dùng bùa hay buff. Giáp Sĩ chỉ đổi vũ khí dài/ngắn từ trang 2 túi F4.
+- Đạo Sĩ, Dị Nhân và Vũ Sĩ gán kỹ năng chuột phải theo các hàng QWE, ASD, ZXC. Nhấn Q, A hoặc Z rồi bấm chuột phải để dùng lần lượt các chiêu khả dụng trong hàng.
+- Linh Long ghi nhớ combo đã chọn. Nhấn Q, A hoặc Z một lần để chọn QWE, ASD hoặc ZXC. Sau khi kết thúc một lượt, chỉ cần bấm chuột phải để dùng lại combo trên mục tiêu mới, kể cả sau khi di chuyển.
+- Linh Long chỉ hoạt động khi Linh Sủng hiện và đi theo nhân vật. Bật Linh Long ở F3, nuôi đủ 5 giờ và giữ sức khỏe từ 29 để dùng combo hoặc đổi vũ khí. Khi ẩn thú, Linh Long tạm ngừng dù ô F3 vẫn được chọn.
+- Bảng thông tin kỹ năng dùng font 16 như bản gốc. Chỉnh màu, cách hiển thị thuộc tính và cự ly của 9 chiêu Ma pháp Dị Nhân. Chiêu hệ phái chưa học cho xem trước chỉ số cấp 1, cấp 2 và điểm kinh nghiệm cần thiết. Giữ riêng điều kiện học của chiêu triệu hồi.
+- Chỉnh nội dung, màu chữ và điều kiện học của 9 chiêu Hô hoán Dị Nhân. Từ Trường Cung tế trở đi, khi học mới phải có chiêu liền trước đạt cấp 4 thật. Không tính cấp cộng từ trang bị hay kỹ năng tạm. Thiếu điều kiện thì giữ nguyên sách. Giữ nguyên kỹ năng đã học và sắp xếp lại thứ tự cấp kỹ năng theo bộ.
+- Chỉnh bảng Tấn công vật lý theo ô chuột và phím tắt hiện tại.
