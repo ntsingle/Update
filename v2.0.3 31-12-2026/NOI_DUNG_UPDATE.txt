@@ -75,3 +75,8 @@
   * Quai Tinh Anh (xanh/tim/vang): 50% rot 5..10 manh.
   * Boss The Gioi: 3 dong x 8..18 manh (24..54 manh, ngau nhien Luc/Lam/Tu/Hong/Hoang).
 - Cap nhat: Server/CoreServer.dll.
+
+[Sua loi mo Tui Ho Mach / Tui Chan Khi bao 1000 nhung chi nhan +10]:
+- ScriptFuns.cpp (LuaAddNormalItem): khi m_ItemList.Add(nIndex, itemSize, true) tu dong gop vao chong co san va xoa nIndex, phai tra ve nActualIdx (m_Items[nSlot].nIdx) thay vi tra ve nIndex da bi xoa.
+- mo_tui_tan_thu.lua (HTTT_MoTui): cong dung so luong (cur + add <= maxStack), khong ghi de chong co san.
+- Cap nhat: Server/CoreServer.dll, Server/Data/scr_logic.pak, Server/manifest, Server/manifest.sig.
