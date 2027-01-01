@@ -50,3 +50,28 @@
   13. [CoreServer + CoreClient] (a) KItem.cpp: bo hardcode bDaThanTien, giu nguyen moi the mau (<c=...>, <color=...>) co san trong ten vat pham de moi cap Da Than Tien (1..6) va thu cuoi hien dung mau theo bang. (b) PhongThanAdminEquipment.inl: cho phep Tool Admin nang cap (operation == 1) trang bi co khoa/han dung (van chan IsTemp va dang giao dich).
   14. [server_patch.pak + client_patch.pak] Cap nhat icon cho 6.1.7361 & 6.1.7362 (Linh Thach) trong magicscript.txt sang \spr\item\vng\updatet12\linh_thach.spr (khong con thieu SPR). Client duoc ghep tu nen Client\data\client_patch.pak de bao toan UI/SPR.
   15. [scr_logic.pak] Them NPC Lam Lam Tien Tu (\script\npc\lam_lam_tien_tu.lua) dung UI, loi thoai va mau chu VNG (Than Thu, Thien Kho 1/10 = 1/10 Tien Dong, Thien Kho 2 = 20 Thien Kho Lenh Phu, Phan Thuong Kinh Nghiem: TK1 1.5M NG / 15K TM, TK2 3.5M NG / 35K TM). Cap nhat lcl_boxes.lua (5564 & 5633) doc task 4610/4611 va dem tien do task 4612.
+  16. [scr_logic.pak] Bo tao trung NPC Bach Chien (BHV_EnsureNpc) trong boss_huyen_vu.lua vi da dat tinh trong npc_pos.dat.
+
+- Doi tieu de cua so Game.exe thanh "Phong Thần Offline" (SetWindowTextW).
+
+[Sua loi hien thi cong thuc ghep (Xich Tung Tu / Do pho)]:
+- PhongThanComposeHint.inl: sua PTComposeItemName cho item_magicscript (6,1,P) tra theo key.part thay vi key.detail (=1 -> nham "Thai Ngu don").
+- Cap nhat: Server/CoreServer.dll, Client/CoreClient.dll.
+
+[Cap nhat day du chuc nang NPC Bach Chien 3 Thon (1002/1003/1004)]:
+- Sua loi Ngoc Hu Cung (1003) nhan nham NPC Bach Chien la cong Dai Chien Dai Hai (tach bang BHV_IS_PORTAL=1).
+- Sua loi Xi Vuu Mo (1004) khong tuong tac duoc.
+- Bo sung day du 5 muc: Bach Chien Lenh (60 Tien Dong), Mua Linh Thach (3 Tien Dong), Than Thu Lenh (25 Linh Thach),
+  Chia Khoa Huyen Vu (5 Tien Dong), Thiem Linh Qua (Linh Luc Dich, Manh Da Bao, Doi Vai Linh, Doi Vai Than).
+
+[Hien thi dung chi so Phap Khi (Do lon / Phap giac / Tri tu linh / Ky nang phap khi)]:
+- PhongThanF1ItemExtras.h: bo sung skillId vao PTF1Hidden (doc cot 76 tu settings\item\001\instrument.txt).
+- KItem.cpp: hien thi them 4 dong thong tin tang truong Phap Khi (Do lon, Phap giac, Tri tu linh, Ky nang phap khi kem trang thai chua kich hoat / da kich hoat va ten ky nang tu g_SkillManager).
+- Cap nhat: Server/CoreServer.dll, Client/CoreClient.dll.
+
+[Giam so luong & ty le rot Manh Thuy Tinh giong Tien Dong]:
+- PhongThanMonsterDrops.inl (PTMD_DropCrystalShard): chuyen tu 15% rot 100 manh co dinh sang giong het Tien Dong (PTMD_DropOfflineXu):
+  * Quai thuong / Boss NV: 1% moi con, so luong theo cap (<30: 1, 30+: 1..2, 60+: 2..3, 90+: 3..5, 120+: 5..8).
+  * Quai Tinh Anh (xanh/tim/vang): 50% rot 5..10 manh.
+  * Boss The Gioi: 3 dong x 8..18 manh (24..54 manh, ngau nhien Luc/Lam/Tu/Hong/Hoang).
+- Cap nhat: Server/CoreServer.dll.
