@@ -64,12 +64,10 @@
 - Bo sung day du 5 muc: Bach Chien Lenh (60 Tien Dong), Mua Linh Thach (3 Tien Dong), Than Thu Lenh (25 Linh Thach),
   Chia Khoa Huyen Vu (5 Tien Dong), Thiem Linh Qua (Linh Luc Dich, Manh Da Bao, Doi Vai Linh, Doi Vai Than).
 
-
 [Hien thi dung chi so Phap Khi (Do lon / Phap giac / Tri tu linh / Ky nang phap khi)]:
 - PhongThanF1ItemExtras.h: bo sung skillId vao PTF1Hidden (doc cot 76 tu settings\item\001\instrument.txt).
 - KItem.cpp: hien thi them 4 dong thong tin tang truong Phap Khi (Do lon, Phap giac, Tri tu linh, Ky nang phap khi kem trang thai chua kich hoat / da kich hoat va ten ky nang tu g_SkillManager).
 - Cap nhat: Server/CoreServer.dll, Client/CoreClient.dll.
-
 
 [Giam so luong & ty le rot Manh Thuy Tinh giong Tien Dong]:
 - PhongThanMonsterDrops.inl (PTMD_DropCrystalShard): chuyen tu 15% rot 100 manh co dinh sang giong het Tien Dong (PTMD_DropOfflineXu):
@@ -78,74 +76,47 @@
   * Boss The Gioi: 3 dong x 8..18 manh (24..54 manh, ngau nhien Luc/Lam/Tu/Hong/Hoang).
 - Cap nhat: Server/CoreServer.dll.
 
-
 [Sua loi mo Tui Ho Mach / Tui Chan Khi bao 1000 nhung chi nhan +10]:
-
 - ScriptFuns.cpp (LuaAddNormalItem): khi m_ItemList.Add(nIndex, itemSize, true) tu dong gop vao chong co san va xoa nIndex, phai tra ve nActualIdx (m_Items[nSlot].nIdx) thay vi tra ve nIndex da bi xoa.
-
 - mo_tui_tan_thu.lua (HTTT_MoTui): cong dung so luong (cur + add <= maxStack), khong ghi de chong co san.
-
 - Cap nhat: Server/CoreServer.dll, Server/Data/scr_logic.pak, Server/manifest, Server/manifest.sig.
 
-
-
 [Hien thi goi y cong thuc ghep Quai Phu / Ngoc / Thuy Tinh]:
-
 - PhongThanComposeHint.inl: bo sung PTKV_IsGemRecipe vao PTComposeHintRows & PTComposeBuildHint (dung PTKV_CanonicalComposeDetail cho Quai Phu/Ngoc da mai, bo qua dong chance=0% de luon hien dung cong thuc 100% can Tinh Thach Cao Cap 8.508.2, vd: 5x Nguyet Hoa + 1x Tinh Thach Cao Cap -> Kim O).
-
 - Cap nhat: Server/CoreServer.dll.
 
-
-
 [Sua loi den man hinh / soc trang ~1s khi mo Game.exe]:
-
 - KWin32App.cpp (InitWindow): bo co WS_VISIBLE de cua so giu an trong luc GameInit() nap PAK va khoi tao DirectDraw.
-
 - PhongThanClient.cpp (GameInit): chi goi ShowWindow(hMain, SW_SHOW) + SetForegroundWindow + SetFocus ngay sau UiPaint(0).
-
 - Cap nhat: Client/Engine.dll, Client/Game.exe.
 
-
-
 [Khoa cung Represent2.dll (bo han Represent3.dll)]:
-
 - PhongThanClient.cpp: ep g_bRepresent3 = false (bo qua Represent=3 trong config.ini), tranh crash/treo D3D khi qua map.
-
 - Build-Modern.ps1: loai bo target Represent3 khoi danh sach build mac dinh.
-
 - Cap nhat: Client/Game.exe.
 
-
-
 [Chuyen Sinh - Rot Cuu Chuyen Tien Dan & Boss Chuyen Sinh 3 dot/ngay]:
-
 - PhongThanMonsterDrops.inl: danh quai tai Van Tien Tran (Phong, map 1070) co ty le 40% nhan 1..3 Cuu Chuyen Tien Dan (3/5013/0) thang vao tui (ho tro to doi cung ban do).
-
 - script/hoat_dong/boss_chuyen_sinh.lua & he_thong/hen_gio.lua: goi 9 Boss Chuyen Sinh (Than Nong, Hien Vien, Xi Vuu) 3 dot/ngay (08h-11h, 14h-17h, 19h-22h) tai dung 9 toa do VNG; tieu diet Boss trao thang Chung Nhan (3/5014..5016) vao tui cho thanh vien to doi da nhan nhiem vu Chuyen Sinh + roi vat pham ngau nhien dung bang.
 
-
-
 [Linh Nguyen - Hien thi icon thanh buff canh Minimap & Bao Thuong ngau nhien 1-2 Linh Nguyen]:
-
 - PhongThanBuffHien.h: them state 4091 (PTBH_STATE_LINHNGUYEN) dung icon goc \spr\item\other\封印的魔镜.spr, hien so diem Linh Nguyen duoi icon canh Minimap va tooltip chi tiet.
-
 - PhongThanLinhThuReward.inl / PhongThanLinhThuLua.inl / ScriptFuns.cpp: tu dong dong bo icon Linh Nguyen khi dang nhap, khi thu thap (Bao Thuong / nhiem vu tuan hoan: ngau nhien 1-2 Linh Nguyen) va khi nhan nuoi Linh Thu.
-
 - Client/data/client_patch.pak: dong goi them icon 32x32 \spr\item\other\封印的魔镜.spr cho buff Linh Nguyen.
-
 - Cap nhat: Server/CoreServer.dll, Client/CoreClient.dll, Client/Game.exe, Client/data/client_patch.pak.
-
 - UiPlayerControlBar.cpp & PhongThanBuffHien.h: co dinh icon Linh Nguyen luon o vi tri ngoai cung ben phai (sat Minimap, khong lan vao buff khac) va doi tooltip chuan VNG (tieu de xanh duong Linh Nguyen + noi dung chu trang).
-
 - Tooltip Trung Pet (PhongThanPetItem.inl): khi Linh Thu con la Trung (Type==0) hien dung tooltip VNG ("Trung Linh Thu dang hap thu tinh hoa..." + "Nhan vao linh thu Ctrl+chuot trai...").
-
 - Tooltip thanh Buff (MouseHover.cpp): tu dong ngat dong 38 ky tu cho tooltip buff, khong con dan ngang dai het man hinh.
-
 - Phap Khi (KItem.cpp): bo dau # truoc ten ky nang, dong chua kich hoat hien mau xam (PT_EQUIP_INACTIVE) nhu dong an tren do, da kich hoat hien mau trang.
-
 - Phap Khi (KItem.cpp): doi mau ten tat ca Phap Khi sang mau vang (PT_ITEM_GOLD_NAME_COLOR) chuan VNG; giu nguyen ky nang theo bang goc instrument.txt.
-
 - Tooltip vat pham Bat Bao Cac / Ngoai trang Bien than (KItem.cpp): hien thi day du cac dong thuoc tinh xanh duong tu ibitem.txt (Phong ngu, Sinh/Noi luc, Hut SL/NL, Giam ST, Xuat chieu...) phia tren dong Con dung duoc, giong VNG.
-
-- Bang Linh Thu F3 (PhongThanPetUi.inl): mo rong chieu rong nhan de hien du chu Tu chat, Than, doi nhan thu 4 ve Linh chuan VNG va hien mac dinh so 0.
-- Tooltip Linh Thu (PhongThanPetItem.inl): chuan hoa bo cuc VNG cho ca Linh Thu chua tien hoa (mo ta + huong dan Ctrl+chuot trai) va Linh Thu da tien hoa (Tu chat, Am Duong, 4 dong thuoc tinh xanh duong tang X diem, ky nang mau vang + cap, huong dan Ctrl+chuot trai).
+- Bang Linh Thu F3 (PhongThanPetUi.inl): mo rong chieu rong nhan de hien du chu Tu chat, Than, doi nhan thu 4 ve Linh chuan VNG va hien mac dinh so 0.
+- Tooltip Linh Thu (PhongThanPetItem.inl): chuan hoa bo cuc VNG cho ca Linh Thu chua tien hoa (mo ta + huong dan Ctrl+chuot trai) va Linh Thu da tien hoa (Tu chat, Am Duong, 4 dong thuoc tinh xanh duong tang X diem, ky nang mau vang + cap, huong dan Ctrl+chuot trai).
+- Sua loi Cong Boss Ngoc Hu Cung & NPC Bach Chien (scr_logic.pak): doi GetItemCount(g,d,p) -> HaveNormalItem(g,d,p,-1) va DelNormalItem(g,d,p,N) -> vong lap DelNormalItem(g,d,p,-1) tren quyet_chien_dong_thien.lua, boss_huyen_vu.lua, boss_na_tra.lua, boss_ma_le_hai_tho.lua, thai_hu_kiem_linh.lua (khac phuc loi du Chia Khoa Huyen Vu / Linh Thach / Tu Tinh van khong vao duoc Boss).
+- Hoc de Ky Nang Linh Thu len O 1 (CoreServer.dll + scr_logic.pak): PhongThanPetPurifyNpc.inl & thu_vien.lua cho phep hoc ky nang moi khi cac o da mo deu day (nhu sau Tinh Hoa lan 1) se tu dong thay the ky nang cu o O 1 dung chuan VNG.
+- Hoan thien He Thong BOT (scr_logic.pak, da ky lai manifest/manifest.sig): bo sung bot2.lua (48 BOT The Gioi di dao 6 thanh thi + luyen cong 12 bai train, tu hoi sinh sau 30s), bvc_lib.lua (30 BOT Chien Truong Thuong-Chu 1071 2 phe tu giao tranh & rut lui hoi mau), botmenu.lua (menu Ctrl+Chuot phai len BOT: Mat dam, Ket ban, Giao dich, Moi vao doi ho tong tinh EXP/do cho nguoi choi, Di theo, Xem trang bi, Oan tu ti, Roi doi), moc vao hen_gio.lua (servertimer.lua) va bang Quan ly BOT trong Lenh Bai GM.
+- Sua loi He Thong Tu Chan Cum 2017 (CoreServer.dll + scr_logic.pak, da ky lai manifest/manifest.sig): (1) Cho phep NPC Da Bao Dao Nhan (Sung Thanh) hoan thanh Do Kiep Truc Co / Kim Dan (truoc bi khoa chi cho Giao Giao Tien Tu); (2) Hoan thanh Do Kiep Kim Dan / Nguyen Anh tang Lenh Bai Kim Dan (3,5208,0) / Lenh Bai Nguyen Anh (3,5305,0) de nang cap an; (3) Kich hoat duoc 12 An Gop Kim Dan & Nguyen Anh (6,1,8219..8230, du 16 buff max-opt den 24h00) va cong nhan du 16 an khi Do Kiep canh gioi tiep theo.
+- Sua 4 loi gameplay & auto (CoreServer.dll + CoreClient.dll + scr_logic.pak, da ky lai manifest/manifest.sig): (1) Tang EXP ky nang 3 he phai len dung 1 diem/lan xuat chieu (truoc 10 lan moi +1 diem); (2) Sua de tu trieu hoi (Di Nhan) hut mau boss/quai khi gay sat thuong Ngu Hanh (Bang/Hoa/Loi/Tho) va vat ly; (3) Fix tu dong danh Alt+A khoa va bam duoi muc tieu dang chon (ca nguoi va quai dich) den khi chet hoac bien mat moi doi muc tieu gan nhat; (4) Boss Hoang Kim tu xuat hien du 11 con sau khi mo server 15s va bo sung khung gio ban ngay.
+- Sua Boss Chuyen Sinh, Boss AI va giu nguyen lich Boss Hoang Kim (CoreServer.dll + scr_logic.pak, da ky lai manifest/manifest.sig): (1) Giu nguyen lich gio xuat hien goc cua 11 Boss Hoang Kim; (2) Moc BCS_OnKill vao quai_chet.lua, sua SetStackItem & AddNormalItem de ha Boss Chuyen Sinh add thang Chung Nhan (neu da nhan NV Chuyen Sinh) va rot 2 vat pham VNG; (3) Sua Boss bi dung yen khong danh lai: mien nhiem do_hurt chong stunlock mat AI (KNpc::DoHurt), giu tam truy duoi >= 800 va luon phan cong (KNpcAI::ProcessAIType01).
+- Sua nhat do cung to doi (CoreServer.dll): thanh vien cung to doi nhat duoc ca tien va vat pham (khong khoa vinh vien) do dong doi danh rot, ke ca qua Pet Linh Thu tu nhat do (KPlayer.cpp + PhongThanPetOptions.inl).
+- Gioi han thanh Buff toi da 32 buff (2 hang x 16 buff/hang, game.exe).
