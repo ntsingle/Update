@@ -120,3 +120,12 @@
 - Sua Boss Chuyen Sinh, Boss AI va giu nguyen lich Boss Hoang Kim (CoreServer.dll + scr_logic.pak, da ky lai manifest/manifest.sig): (1) Giu nguyen lich gio xuat hien goc cua 11 Boss Hoang Kim; (2) Moc BCS_OnKill vao quai_chet.lua, sua SetStackItem & AddNormalItem de ha Boss Chuyen Sinh add thang Chung Nhan (neu da nhan NV Chuyen Sinh) va rot 2 vat pham VNG; (3) Sua Boss bi dung yen khong danh lai: mien nhiem do_hurt chong stunlock mat AI (KNpc::DoHurt), giu tam truy duoi >= 800 va luon phan cong (KNpcAI::ProcessAIType01).
 - Sua nhat do cung to doi (CoreServer.dll): thanh vien cung to doi nhat duoc ca tien va vat pham (khong khoa vinh vien) do dong doi danh rot, ke ca qua Pet Linh Thu tu nhat do (KPlayer.cpp + PhongThanPetOptions.inl).
 - Gioi han thanh Buff toi da 32 buff (2 hang x 16 buff/hang, game.exe).
+
+- Mở toàn bộ 55 Yêu Quyết (gỡ chặn 10 loại gồm bỏ kháng vật lý, bỏ toàn kháng, v.v.).
+- Sửa lỗi mất hình ảnh kỹ năng thú triệu hồi khi PK người chơi (đánh quái vẫn hiện).
+- Sửa Hộp Thú Tinh Quân Cấp 6 đổi tại Đa Bảo và mở hộp trả về thú vĩnh viễn (bỏ hạn 7 ngày).
+- Mở mua Thiên Khố Lệnh Phù Loại 2 tại Lam Lâm Tiên Tử; cập nhật thưởng Thiên Khố chuẩn VNG (EXP + Đồng Bảo An ngày thường/ngày vàng T7-CN + thưởng mốc 5..40).
+- Cập nhật bảng EXP Nhiệm vụ Hữu Huy (Liên Hoàn) chuẩn VNG: 1.000.000 (NV1) tăng +75.000 mỗi lượt đến 5.050.000 (NV55).
+- Thêm thông báo hệ thống trên khung chat khi thăng cấp/luyện/khảm thành công hoặc thất bại, kèm đầy đủ thuộc tính trang bị vừa luyện.
+- Tự đo đỉnh đầu hình ảnh Boss/quái lớn để đặt tên và thanh máu cao trên đầu Boss, không còn bị tụt ngang bụng.
+- Sửa lỗi 16 Boss thế giới/sự kiện (Ma Lễ Thanh/Hồng/Hải/Thọ, Bạch Hổ, Thanh Long, Huyền Vũ, Phụng Hoàng, Ngũ Long, Na Tra, Nhị Lang Thần, Khương Tử Nha, Hắc Thần, Niên Thú, Thái Hư Kiếm Linh, Thông Thiên Hỏa/Phong) không chạy OnDeath khi bị hạ; đồng thời cho rơi trực tiếp 8 vật phẩm từ bảng thưởng xuống đất xung quanh Boss kèm xuất hiện Rương Báu và thông báo.
